@@ -63,3 +63,4 @@
 | 2026-11-23 | 擦肩而過（Brush Past）｜AI創作歌曲·改編自 BMC 與 BIOS 設定對齊工具 | YouTube 上架（ChouAP Tunes 第 36 首） | https://youtu.be/4zw_v4zFa3w | 僅記錄公開連結 |
 | 2026-11-24 | 空著等待（Left Waiting）｜AI創作歌曲·改編自 ESXi 評估授權重置工具 | YouTube 上架（ChouAP Tunes 第 38 首） | https://youtu.be/WyLQs2UTjDQ | 僅記錄公開連結 |
 | 2026-11-25 | 倒帶（Rewind）｜AI創作歌曲·改編自資料碟初始化與還原工具 | YouTube 上架（ChouAP Tunes 第 39 首） | https://youtu.be/Wyzli8kPWVM | 僅記錄公開連結 |
+| 2026-12-01 | 最心疼的奇蹟（The Most Heartaching Miracle）｜AI創作歌曲・人生階段：初次當爸爸 | YouTube 上架（南得呦 人生階段 第 9 章） | https://youtu.be/3Rv88Zke1xA | 僅記錄公開連結 |
