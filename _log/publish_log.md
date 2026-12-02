@@ -64,3 +64,4 @@
 | 2026-11-24 | 空著等待（Left Waiting）｜AI創作歌曲·改編自 ESXi 評估授權重置工具 | YouTube 上架（ChouAP Tunes 第 38 首） | https://youtu.be/WyLQs2UTjDQ | 僅記錄公開連結 |
 | 2026-11-25 | 倒帶（Rewind）｜AI創作歌曲·改編自資料碟初始化與還原工具 | YouTube 上架（ChouAP Tunes 第 39 首） | https://youtu.be/Wyzli8kPWVM | 僅記錄公開連結 |
 | 2026-12-01 | 最心疼的奇蹟（The Most Heartaching Miracle）｜AI創作歌曲・人生階段：初次當爸爸 | YouTube 上架（南得呦 人生階段 第 9 章） | https://youtu.be/3Rv88Zke1xA | 僅記錄公開連結 |
+| 2026-12-02 | 謝謝你，沒有放棄（Thank You for Not Giving Up）｜AI創作歌曲・人生階段：高中半工半讀 | YouTube 上架（南得呦 人生階段 第 1 章） | https://youtu.be/TmVI_X9TJxk | 僅記錄公開連結 |
