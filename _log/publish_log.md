@@ -69,3 +69,4 @@
 | 2026-12-04 | 謝謝你陪我走過（Thank You for Walking with Me）｜AI創作歌曲・獻給一起奮戰的護理夥伴 | YouTube 上架（南得呦 第 43 首） | https://youtu.be/OEoNLkIIt1o | 僅記錄公開連結 |
 | 2026-12-09 | 磨練三年（Three Years of Growth）｜AI創作歌曲・因果人生：寫給國中的兒子 | YouTube 上架（南得呦 因果人生） | https://youtu.be/tgAmtD9tu2Y | 僅記錄公開連結 |
 | 2026-12-09 | Godfather of Light（科技乾爹）｜AI創作歌曲・致敬半導體供應鏈的感恩讚頌曲 | YouTube 上架（ChouAP Tunes 第 45 首） | https://youtu.be/qRhv2Uco2bI | 僅記錄公開連結 |
+| 2026-12-10 | A Life of Compounding（複利人生）｜AI創作歌曲・致敬股神巴菲特的美式民謠敘事曲 | YouTube 上架（ChouAP Tunes 第 46 首） | https://youtu.be/jwmQuzzKTCk | 僅記錄公開連結 |
