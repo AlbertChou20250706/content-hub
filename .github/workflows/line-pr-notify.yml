@@ -3,6 +3,7 @@ name: LINE PR Notify
 on:
   pull_request:
     types: [opened, closed]
+  workflow_dispatch: {}
 
 permissions:
   contents: read
@@ -11,7 +12,17 @@ jobs:
   notify:
     runs-on: ubuntu-latest
     steps:
+      - name: Whoami check (manual trigger only) - identify which LINE OA this token belongs to
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          LINE_TOKEN: ${{ secrets.LINE_CHANNEL_ACCESS_TOKEN }}
+        run: |
+          echo "Querying LINE's own /v2/bot/info endpoint (public profile info only, never the token itself):"
+          curl -sS -X GET https://api.line.me/v2/bot/info \
+            -H "Authorization: Bearer ${LINE_TOKEN}"
+
       - name: Build and send LINE broadcast
+        if: github.event_name == 'pull_request'
         env:
           LINE_TOKEN: ${{ secrets.LINE_CHANNEL_ACCESS_TOKEN }}
           PR_ACTION: ${{ github.event.action }}
