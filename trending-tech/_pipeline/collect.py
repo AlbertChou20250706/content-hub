@@ -18,13 +18,12 @@ simply contributes zero items if it fails, so the other sources still get
 recorded for the day.
 """
 import json
-import re
+import os
 import sys
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import requests
-from bs4 import BeautifulSoup
 
 PIPELINE_DIR = Path(__file__).resolve().parent
 SOURCES_PATH = PIPELINE_DIR / "sources.json"
@@ -93,37 +92,53 @@ def collect_hackernews(cfg):
 
 
 def collect_github_trending(cfg):
+    """Approximate "trending" via the official Search API instead of scraping
+    github.com/trending's HTML: repos created in the last N days, sorted by
+    total stars. Since the repo can't be older than that window, its total
+    star count is effectively "stars gained in this window" — a reasonable,
+    version-stable proxy for a sudden breakout repo, and immune to GitHub
+    changing the trending page's markup.
+    """
     items = []
     try:
-        resp = requests.get(cfg["url"], timeout=TIMEOUT, headers={"User-Agent": USER_AGENT})
+        headers = {
+            "Accept": "application/vnd.github+json",
+            "X-GitHub-Api-Version": "2022-11-28",
+            "User-Agent": USER_AGENT,
+        }
+        token = os.environ.get("GITHUB_TOKEN")
+        if token:
+            headers["Authorization"] = f"Bearer {token}"
+
+        since = (
+            datetime.now(timezone.utc) - timedelta(days=cfg.get("created_within_days", 3))
+        ).strftime("%Y-%m-%d")
+        resp = requests.get(
+            cfg["search_api_url"],
+            params={"q": f"created:>{since}", "sort": "stars", "order": "desc", "per_page": cfg["keep_top_n"]},
+            headers=headers,
+            timeout=TIMEOUT,
+        )
         resp.raise_for_status()
-        soup = BeautifulSoup(resp.text, "html.parser")
+        data = resp.json()
         fetched = []
-        for row in soup.select("article.Box-row"):
-            link = row.select_one("h2 a")
-            if not link or not link.get("href"):
-                continue
-            full_name = link["href"].strip("/")
-            desc_tag = row.select_one("p")
-            description = desc_tag.get_text(strip=True) if desc_tag else ""
-            stars_today = 0
-            match = re.search(r"([\d,]+)\s+stars?\s+today", row.get_text(" "))
-            if match:
-                stars_today = int(match.group(1).replace(",", ""))
+        for repo in data.get("items", [])[: cfg["keep_top_n"]]:
             fetched.append(
                 {
                     "source": "github_trending",
-                    "id": f"gh_{full_name}",
-                    "title": full_name,
-                    "url": f"https://github.com/{full_name}",
-                    "raw_score": stars_today,
-                    "extra": {"description": description},
+                    "id": f"gh_{repo['full_name']}",
+                    "title": repo["full_name"],
+                    "url": repo["html_url"],
+                    "raw_score": repo.get("stargazers_count", 0),
+                    "extra": {
+                        "description": repo.get("description") or "",
+                        "language": repo.get("language") or "",
+                    },
                 }
             )
-        fetched.sort(key=lambda it: it["raw_score"], reverse=True)
-        items = normalize_scores(fetched[: cfg["keep_top_n"]])
+        items = normalize_scores(fetched)
         if not items:
-            print("[github_trending] parsed 0 repos — GitHub likely changed its markup", file=sys.stderr)
+            print("[github_trending] search API returned 0 repos", file=sys.stderr)
     except Exception as exc:  # noqa: BLE001
         print(f"[github_trending] source failed: {exc}", file=sys.stderr)
     return items

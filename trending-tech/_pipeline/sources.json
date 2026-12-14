@@ -10,9 +10,10 @@
   },
   "github_trending": {
     "enabled": true,
-    "url": "https://github.com/trending?since=daily",
+    "search_api_url": "https://api.github.com/search/repositories",
+    "created_within_days": 3,
     "keep_top_n": 8,
-    "_note": "沒有官方 API，抓 trending 頁面 HTML（.Box-row 區塊）。GitHub 改版面時這支最可能要修。"
+    "_note": "用官方 Search API 查「最近 N 天內新建立、star 數最高」的 repo 近似 Trending，不爬 HTML，GitHub 改版面不受影響。用 Actions 自動附的 GITHUB_TOKEN 驗證（collect.py 自己讀 GITHUB_TOKEN 環境變數），不用另外加 Secret。"
   },
   "rss": {
     "enabled": true,

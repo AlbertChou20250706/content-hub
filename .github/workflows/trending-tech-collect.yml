@@ -20,9 +20,11 @@ jobs:
           python-version: "3.12"
 
       - name: Install dependencies
-        run: pip install --quiet requests beautifulsoup4
+        run: pip install --quiet requests
 
       - name: Run collect.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 trending-tech/_pipeline/collect.py
 
       - name: Commit updated snapshot (if changed)
