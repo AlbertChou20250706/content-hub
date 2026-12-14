@@ -1,4 +1,266 @@
 {
-  "_comment": "collect.py 每天 append 一筆，保留最近 sources.json 設定的 window_days 天，超過自動丟棄最舊的。rank.py 讀這份檔案做跨日加權排名，不是人工維護。",
-  "snapshots": []
+ "_comment": "collect.py 每天 append 一筆，保留最近 sources.json 設定的 window_days 天，超過自動丟棄最舊的。rank.py 讀這份檔案做跨日加權排名，不是人工維護。",
+ "snapshots": [
+  {
+   "date": "2026-12-14",
+   "items": [
+    {
+     "source": "hackernews",
+     "id": "hn_50872798",
+     "title": "Ask HN: What are you optimistic about?",
+     "url": "https://news.ycombinator.com/item?id=50872798",
+     "raw_score": 605,
+     "extra": {
+      "comments": 1172
+     },
+     "score": 100.0
+    },
+    {
+     "source": "hackernews",
+     "id": "hn_50869724",
+     "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+     "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+     "raw_score": 426,
+     "extra": {
+      "comments": 143
+     },
+     "score": 48.86
+    },
+    {
+     "source": "hackernews",
+     "id": "hn_50876802",
+     "title": "First steps on a new server",
+     "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+     "raw_score": 406,
+     "extra": {
+      "comments": 194
+     },
+     "score": 43.14
+    },
+    {
+     "source": "hackernews",
+     "id": "hn_50874752",
+     "title": "Disappearing White Christmas",
+     "url": "https://www.adriankrebs.ch/blog/white-christmas/",
+     "raw_score": 391,
+     "extra": {
+      "comments": 220
+     },
+     "score": 38.86
+    },
+    {
+     "source": "hackernews",
+     "id": "hn_50880229",
+     "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+     "url": "https://gravitylinux.org/blog/m4-release/",
+     "raw_score": 367,
+     "extra": {
+      "comments": 169
+     },
+     "score": 32.0
+    },
+    {
+     "source": "hackernews",
+     "id": "hn_50879862",
+     "title": "AI is writing the equivalent of the public internet every 15 days",
+     "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+     "raw_score": 351,
+     "extra": {
+      "comments": 233
+     },
+     "score": 27.43
+    },
+    {
+     "source": "hackernews",
+     "id": "hn_50876644",
+     "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+     "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+     "raw_score": 301,
+     "extra": {
+      "comments": 145
+     },
+     "score": 13.14
+    },
+    {
+     "source": "hackernews",
+     "id": "hn_50875205",
+     "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
+     "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
+     "raw_score": 255,
+     "extra": {
+      "comments": 116
+     },
+     "score": 0.0
+    },
+    {
+     "source": "github_trending",
+     "id": "gh_anomalyco/blood",
+     "title": "anomalyco/blood",
+     "url": "https://github.com/anomalyco/blood",
+     "raw_score": 1558,
+     "extra": {
+      "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+      "language": ""
+     },
+     "score": 100.0
+    },
+    {
+     "source": "github_trending",
+     "id": "gh_huami1314/Facet",
+     "title": "huami1314/Facet",
+     "url": "https://github.com/huami1314/Facet",
+     "raw_score": 712,
+     "extra": {
+      "description": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
+      "language": "Swift"
+     },
+     "score": 29.85
+    },
+    {
+     "source": "github_trending",
+     "id": "gh_hejingzhouai/geminidock",
+     "title": "hejingzhouai/geminidock",
+     "url": "https://github.com/hejingzhouai/geminidock",
+     "raw_score": 687,
+     "extra": {
+      "description": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
+      "language": "Python"
+     },
+     "score": 27.78
+    },
+    {
+     "source": "github_trending",
+     "id": "gh_lovisdotio/cloud-lab",
+     "title": "lovisdotio/cloud-lab",
+     "url": "https://github.com/lovisdotio/cloud-lab",
+     "raw_score": 529,
+     "extra": {
+      "description": "Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.",
+      "language": "JavaScript"
+     },
+     "score": 14.68
+    },
+    {
+     "source": "github_trending",
+     "id": "gh_zhenbai123/GPT-code-video-skills",
+     "title": "zhenbai123/GPT-code-video-skills",
+     "url": "https://github.com/zhenbai123/GPT-code-video-skills",
+     "raw_score": 460,
+     "extra": {
+      "description": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
+      "language": "Python"
+     },
+     "score": 8.96
+    },
+    {
+     "source": "github_trending",
+     "id": "gh_Exploit-Garbage/Plumb",
+     "title": "Exploit-Garbage/Plumb",
+     "url": "https://github.com/Exploit-Garbage/Plumb",
+     "raw_score": 418,
+     "extra": {
+      "description": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
+      "language": "Python"
+     },
+     "score": 5.47
+    },
+    {
+     "source": "github_trending",
+     "id": "gh_Dgkncn/antigravity-breakarmor",
+     "title": "Dgkncn/antigravity-breakarmor",
+     "url": "https://github.com/Dgkncn/antigravity-breakarmor",
+     "raw_score": 384,
+     "extra": {
+      "description": "Google Antigravity (AGY) v4.5 一键满血直通部署套件（精简防截断规约 / 三阶段巩固 Hook / 自动更新冻结 / 异步实时健康悬浮窗 / 一键无损回滚） | nnnnbbbplus原创",
+      "language": "Python"
+     },
+     "score": 2.65
+    },
+    {
+     "source": "github_trending",
+     "id": "gh_xsser/agx",
+     "title": "xsser/agx",
+     "url": "https://github.com/xsser/agx",
+     "raw_score": 352,
+     "extra": {
+      "description": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
+      "language": "Python"
+     },
+     "score": 0.0
+    },
+    {
+     "source": "rss:eetimes",
+     "id": "rss_eetimes_7752552501129143781",
+     "title": "Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders",
+     "url": "https://www.eetimes.com/canadas-dual-use-chip-push-hinges-on-turning-tests-into-orders/",
+     "raw_score": 6,
+     "extra": {
+      "feed_label": "EE Times（半導體／電子產業）",
+      "category_hint": "科技業觀察（半導體供應鏈）"
+     },
+     "score": 100.0
+    },
+    {
+     "source": "rss:eetimes",
+     "id": "rss_eetimes_154477487265033667",
+     "title": "Macronix NVM: Overcoming Next-Gen Storage Hurdles in AI, Automotive, and Healthcare",
+     "url": "https://www.eetimes.com/macronix-nvm-overcoming-next-gen-storage-hurdles-in-ai-automotive-and-healthcare/",
+     "raw_score": 5,
+     "extra": {
+      "feed_label": "EE Times（半導體／電子產業）",
+      "category_hint": "科技業觀察（半導體供應鏈）"
+     },
+     "score": 80.0
+    },
+    {
+     "source": "rss:eetimes",
+     "id": "rss_eetimes_5258213670112823577",
+     "title": "Why Materials Will Decide the Next Chip Era",
+     "url": "https://www.eetimes.com/why-materials-will-decide-the-next-chip-era/",
+     "raw_score": 4,
+     "extra": {
+      "feed_label": "EE Times（半導體／電子產業）",
+      "category_hint": "科技業觀察（半導體供應鏈）"
+     },
+     "score": 60.0
+    },
+    {
+     "source": "rss:eetimes",
+     "id": "rss_eetimes_1846073106846442399",
+     "title": "Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip",
+     "url": "https://www.eetimes.com/wolfspeed-ceo-robert-feurle-on-the-power-of-vertical-integration-from-crystal-to-chip/",
+     "raw_score": 3,
+     "extra": {
+      "feed_label": "EE Times（半導體／電子產業）",
+      "category_hint": "科技業觀察（半導體供應鏈）"
+     },
+     "score": 40.0
+    },
+    {
+     "source": "rss:eetimes",
+     "id": "rss_eetimes_7626947311683917791",
+     "title": "Sabi and AMD Control AI with Your Thoughts",
+     "url": "https://www.eetimes.com/sabi-and-amd-control-ai-with-your-thoughts/",
+     "raw_score": 2,
+     "extra": {
+      "feed_label": "EE Times（半導體／電子產業）",
+      "category_hint": "科技業觀察（半導體供應鏈）"
+     },
+     "score": 20.0
+    },
+    {
+     "source": "rss:eetimes",
+     "id": "rss_eetimes_9077124549577063146",
+     "title": "Toward a $2.6T Semiconductor Market: Can You Trust Your Order Book?",
+     "url": "https://www.eetimes.com/toward-a-2-6t-semiconductor-market-can-you-trust-your-order-book/",
+     "raw_score": 1,
+     "extra": {
+      "feed_label": "EE Times（半導體／電子產業）",
+      "category_hint": "科技業觀察（半導體供應鏈）"
+     },
+     "score": 0.0
+    }
+   ]
+  }
+ ]
 }
