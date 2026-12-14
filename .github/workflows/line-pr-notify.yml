@@ -31,11 +31,25 @@ jobs:
           PR_TITLE: ${{ github.event.pull_request.title }}
           PR_AUTHOR: ${{ github.event.pull_request.user.login }}
           PR_URL: ${{ github.event.pull_request.html_url }}
+          PR_BODY: ${{ github.event.pull_request.body }}
         run: |
+          # Strip the "Generated with Claude Code" attribution footer (not useful
+          # content for a LINE message) and cap the length so the message stays
+          # readable instead of dumping a whole PR template.
+          CLEAN_BODY=$(printf '%s' "${PR_BODY:-}" | sed '/🤖 Generated with/,$d' | sed -e 's/[[:space:]]*$//' | sed '/^$/N;/^\n$/D')
+          SHORT_BODY=$(printf '%s' "$CLEAN_BODY" | head -c 600)
+          if [ "${#CLEAN_BODY}" -gt 600 ]; then
+            SHORT_BODY="${SHORT_BODY}…（更多請見連結）"
+          fi
+
           if [ "$PR_ACTION" = "opened" ]; then
-            printf -v TEXT '📬 [PR 建立] #%s %s\n作者：%s\n待審核：%s' "$PR_NUMBER" "$PR_TITLE" "$PR_AUTHOR" "$PR_URL"
+            if [ -n "$SHORT_BODY" ]; then
+              printf -v TEXT '📬 [PR 建立] #%s %s\n作者：%s\n\n%s\n\n待審核：%s' "$PR_NUMBER" "$PR_TITLE" "$PR_AUTHOR" "$SHORT_BODY" "$PR_URL"
+            else
+              printf -v TEXT '📬 [PR 建立] #%s %s\n作者：%s\n待審核：%s' "$PR_NUMBER" "$PR_TITLE" "$PR_AUTHOR" "$PR_URL"
+            fi
           elif [ "$PR_MERGED" = "true" ]; then
-            printf -v TEXT '🎉 [Daily Tool Digest] PR 已成功合併至 main\n#%s %s\n%s' "$PR_NUMBER" "$PR_TITLE" "$PR_URL"
+            printf -v TEXT '🎉 PR 已成功合併至 main\n#%s %s\n%s' "$PR_NUMBER" "$PR_TITLE" "$PR_URL"
           else
             printf -v TEXT '⚠️ PR 已關閉（未合併，順延至下週）\n#%s %s\n%s' "$PR_NUMBER" "$PR_TITLE" "$PR_URL"
           fi
