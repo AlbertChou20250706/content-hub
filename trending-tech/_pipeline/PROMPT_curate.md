@@ -4,7 +4,7 @@
 
 ## 背景
 
-`trending-tech/_pipeline/collect.py` 每天蒐集 Hacker News、GitHub Trending、兩個科技／財經 RSS 的當日熱門榜，存進 `trending-tech/_pipeline/_state/daily_snapshots.json` 的滾動視窗。`rank.py` 已經在你之前執行過，用「跨日加權」（同一項目連續多天上榜＋分數加總，比單日最高分更能代表「真的持續受矚目」）算出本次最高分的兩則，寫在 `trending-tech/_pipeline/_state/top_picks_<今天日期>.json`（檔名裡的日期用當天實際日期，自己用 `ls trending-tech/_pipeline/_state/top_picks_*.json` 找最新的一份，不要用猜的）。
+`trending-tech/_pipeline/collect.py` 每天蒐集 Hacker News、GitHub Trending、三個科技／財經 RSS（含一個台灣視角）的當日熱門榜，存進 `trending-tech/_pipeline/_state/daily_snapshots.json` 的滾動視窗。`rank.py` 已經在你之前執行過，用「跨日加權」（同一項目連續多天上榜＋分數加總，比單日最高分更能代表「真的持續受矚目」）算出本次最高分的兩則，寫在 `trending-tech/_pipeline/_state/top_picks_<今天日期>.json`（檔名裡的日期用當天實際日期，自己用 `ls trending-tech/_pipeline/_state/top_picks_*.json` 找最新的一份，不要用猜的）。
 
 這份候選池**不限於 SIT**，目的是餵給兩個下游：
 - **技術頻道（Albert Biahal，`@AlbertBiahal`）**：技術角度的深度解讀
