@@ -51,6 +51,17 @@ Albert.Chou
 - **屬性：輕量筆記，不是正式主題**——不需要 `youtube_metadata.md`、`social_posts.md`，也不需要回填 `_log/publish_log.md`；只要一份 `README.md` 說清楚內容即可
 - 一樣受本檔案「內容規範」的總規範約束（見下方）
 
+## `trending-tech/` — 外部科技熱門候選池（獨立於 `topics/` 之外的頂層分類，2026-12-14 建立）
+
+- **跟 `daily-tools/` 的差異**：`daily-tools/` 是 `daily-tool-digest` 挖 Albert **自己過去寫的工具／腳本**當候選；`trending-tech/` 是**外部**來源（Hacker News、GitHub Trending、科技／財經 RSS）的熱門話題候選池，範圍不侷限在 SIT，涵蓋 ChouAP Tunes 2026-12-11 定的四大類（技術現場、外部技術與科技資訊、科技業觀察、股市與投資）
+- **不是 `topics/` 的子項目**：`trending-tech/<YYYY-MM-DD>_<slug>/source.md` 跟 `topics/` 是平行的頂層分類，不套用「新增主題的標準流程」那一套規則
+- **屬性：輕量候選池，不是正式主題**——不需要 `README.md`（用 `source.md`）、`youtube_metadata.md`、`social_posts.md`，也不需要回填 `_log/publish_log.md`；Albert 自己過濾後才決定要不要設計成技術頻道（Albert Biahal）或音樂頻道（ChouAP Tunes）的正式主題
+- **兩階段自動化**（程式碼在 `trending-tech/_pipeline/`，workflow 在根目錄 `.github/workflows/trending-tech-*.yml`，檔名前綴比照既有規則）：
+  1. **每日蒐集**（`trending-tech-collect.yml`，每天 23:00 台灣時間）：`collect.py` 抓三個免費、免金鑰來源的當日熱門榜（來源清單在 `trending-tech/_pipeline/sources.json`，可直接改不用動程式），寫進滾動視窗的 `trending-tech/_pipeline/_state/daily_snapshots.json`（保留最近 7 天），直接 commit 到 `main`，不開 PR——這步只是記錄原始數據，沒有內容判斷
+  2. **週一、週五精選**（`trending-tech-curate.yml`，台灣時間 10:00）：`rank.py` 用「跨日加權」（同一項目連續多天上榜 + 分數加總）選出總分最高兩則（不是只看單日快照，避免被單篇一日爆紅的文章洗版），`claude -p` 讀入選結果搭配 `PROMPT_curate.md` 的指示，各自寫一篇 `source.md`（技術角度＋音樂／故事張力角度兩個方向都寫），**開 PR 到 content-hub 讓 Albert 審核**，不直接 push 到 main
+- **需要的 Secret**：`ANTHROPIC_API_KEY`（給週一／週五那支 `claude -p` 用）——這個要 Albert 自己到 repo 設定加，Claude Code session 不能自己建立 Secret
+- 一樣受本檔案「內容規範」的總規範約束（見下方）；`sources.json` 裡的來源都是公開 RSS／API，不需要也不可以放任何金鑰進去
+
 ## `_log/publish_log.md` 是發布歷史的唯一真實來源
 
 - 每次新主題**發布完成**（YouTube 上架、social post 發出等動作），都要在 `_log/publish_log.md` 補一筆紀錄

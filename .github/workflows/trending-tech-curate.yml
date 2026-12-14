@@ -1,0 +1,46 @@
+name: trending-tech curate (Mon/Fri)
+
+on:
+  schedule:
+    # 10:00 Taiwan time (UTC+8) Mon & Fri = 02:00 UTC, same calendar date.
+    - cron: "0 2 * * 1,5"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+  id-token: write
+
+jobs:
+  curate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Rank this week's collected candidates (deterministic, no LLM)
+        run: python3 trending-tech/_pipeline/rank.py
+
+      - name: Configure git identity
+        run: |
+          git config user.name "trending-tech-bot"
+          git config user.email "actions@users.noreply.github.com"
+
+      - name: Write up the top picks and open a PR
+        uses: anthropics/claude-code-action@v1
+        with:
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          prompt: |
+            Read and follow trending-tech/_pipeline/PROMPT_curate.md in this
+            repository exactly. It is written in Traditional Chinese and is
+            your complete set of instructions for this run — do not ask for
+            clarification, there is no human watching this run.
+          claude_args: |
+            --permission-mode default
+            --allowedTools "Read,Write,Edit,Glob,Bash(git:*),Bash(gh pr create:*),WebFetch"
