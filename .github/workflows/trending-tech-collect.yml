@@ -1,0 +1,40 @@
+name: trending-tech daily collect
+
+on:
+  schedule:
+    # 23:00 Taiwan time (UTC+8) every day = 15:00 UTC, same calendar date.
+    - cron: "0 15 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install --quiet requests
+
+      - name: Run collect.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 trending-tech/_pipeline/collect.py
+
+      - name: Commit updated snapshot (if changed)
+        run: |
+          git config user.name "trending-tech-bot"
+          git config user.email "actions@users.noreply.github.com"
+          if git diff --quiet -- trending-tech/_pipeline/_state/daily_snapshots.json; then
+            echo "No change to the snapshot today, nothing to commit."
+            exit 0
+          fi
+          git add trending-tech/_pipeline/_state/daily_snapshots.json
+          git commit -m "trending-tech: daily snapshot $(date -u +%Y-%m-%d)"
+          git push origin HEAD:main
