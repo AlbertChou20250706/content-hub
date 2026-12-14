@@ -59,7 +59,7 @@ Albert.Chou
 - **兩階段自動化**（程式碼在 `trending-tech/_pipeline/`，workflow 在根目錄 `.github/workflows/trending-tech-*.yml`，檔名前綴比照既有規則）：
   1. **每日蒐集**（`trending-tech-collect.yml`，每天 23:00 台灣時間）：`collect.py` 抓三個來源的當日熱門榜——Hacker News 官方 API、GitHub 官方 Search API（查「最近 3 天內新建立、star 數最高」的 repo 近似 Trending，不爬 HTML，用 Actions 自動附的 `GITHUB_TOKEN` 驗證）、兩個 RSS——都免金鑰（來源清單在 `trending-tech/_pipeline/sources.json`，可直接改不用動程式），寫進滾動視窗的 `trending-tech/_pipeline/_state/daily_snapshots.json`（保留最近 7 天），直接 commit 到 `main`，不開 PR——這步只是記錄原始數據，沒有內容判斷
   2. **週一、週五精選**（`trending-tech-curate.yml`，台灣時間 10:00）：`rank.py` 用「跨日加權」（同一項目連續多天上榜 + 分數加總）選出總分最高兩則（不是只看單日快照，避免被單篇一日爆紅的文章洗版），`claude -p` 讀入選結果搭配 `PROMPT_curate.md` 的指示，各自寫一篇 `source.md`（技術角度＋音樂／故事張力角度兩個方向都寫），**開 PR 到 content-hub 讓 Albert 審核**，不直接 push 到 main
-- **需要的 Secret**：`ANTHROPIC_API_KEY`（給週一／週五那支 `claude -p` 用）——這個要 Albert 自己到 repo 設定加，Claude Code session 不能自己建立 Secret
+- **需要的 Secret**：`CLAUDE_CODE_OAUTH_TOKEN`（給週一／週五那支 `claude-code-action` 用）——這個要 Albert 自己到 repo 設定加，Claude Code session 不能自己建立 Secret。這個 token 吃的是 Albert 自己 Claude Code／claude.ai 訂閱的額度（Pro／Max／Ultra／Team／Enterprise 都支援），不是另外單獨計費的 Anthropic Console API Key，取得方式：在任一台已登入該訂閱帳號、裝了 Claude Code CLI 的機器上執行 `claude setup-token`，瀏覽器跳出授權畫面按同意後，終端機會印出一長串 token，複製貼進 repo 的 `CLAUDE_CODE_OAUTH_TOKEN` 這個 Secret（**不是** `ANTHROPIC_API_KEY`，名字要對）。注意：這個 token 綁定執行 `setup-token` 當下登入的那個訂閱帳號、有效期一年到期要重新產生，而且跟 Albert 平常互動用 Claude Code／claude.ai 的額度是**同一個池子**，不是獨立配額。
 - 一樣受本檔案「內容規範」的總規範約束（見下方）；`sources.json` 裡的來源都是公開 RSS／API，不需要也不可以放任何金鑰進去
 
 ## `_log/publish_log.md` 是發布歷史的唯一真實來源
