@@ -25,10 +25,11 @@
         "category_hint": "科技業觀察（半導體供應鏈）"
       },
       {
-        "name": "marketwatch_technology",
-        "label": "MarketWatch Technology（科技股市場）",
-        "url": "http://feeds.marketwatch.com/marketwatch/technology/",
-        "category_hint": "股市與投資"
+        "name": "google_news_tech_stocks",
+        "label": "Google News 搜尋：科技股市場（股市與投資）",
+        "url": "https://news.google.com/rss/search?q=technology%20stocks%20market%20earnings&hl=en-US&gl=US&ceid=US:en",
+        "category_hint": "股市與投資",
+        "_note": "MarketWatch 的舊版 RSS（feeds.marketwatch.com）已停用（2026-12-14 實測回傳 403/404），改用 Google News 搜尋查詢，查詢字串可直接改，不用找新的媒體 RSS 網址"
       }
     ],
     "keep_top_n_per_feed": 6,
