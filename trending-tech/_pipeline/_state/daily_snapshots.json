@@ -405,6 +405,411 @@
      "score": 0.0
     }
    ]
+  },
+  {
+   "date": "2026-12-15",
+   "items": [
+    {
+     "source": "hackernews",
+     "id": "hn_50889013",
+     "title": "DeepSeek-v4.1-Flash-1214",
+     "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+     "raw_score": 2202,
+     "extra": {
+      "comments": 930
+     },
+     "score": 100.0
+    },
+    {
+     "source": "hackernews",
+     "id": "hn_50895017",
+     "title": "Skydive",
+     "url": "https://openai.com/index/meet-skydive/",
+     "raw_score": 1463,
+     "extra": {
+      "comments": 1243
+     },
+     "score": 59.13
+    },
+    {
+     "source": "hackernews",
+     "id": "hn_50894458",
+     "title": "Permission received from Arm to keep running this site",
+     "url": "https://arm.jonpalmisc.com/?date=20261214",
+     "raw_score": 831,
+     "extra": {
+      "comments": 96
+     },
+     "score": 24.17
+    },
+    {
+     "source": "hackernews",
+     "id": "hn_50899404",
+     "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+     "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+     "raw_score": 674,
+     "extra": {
+      "comments": 299
+     },
+     "score": 15.49
+    },
+    {
+     "source": "hackernews",
+     "id": "hn_50889233",
+     "title": "HashiCorp HCP Terraform is still down after the weekend",
+     "url": "https://status.hashicorp.com",
+     "raw_score": 653,
+     "extra": {
+      "comments": 401
+     },
+     "score": 14.33
+    },
+    {
+     "source": "hackernews",
+     "id": "hn_50893169",
+     "title": "Gemini Agent",
+     "url": "https://gemini.google/overview/agent/",
+     "raw_score": 553,
+     "extra": {
+      "comments": 267
+     },
+     "score": 8.79
+    },
+    {
+     "source": "hackernews",
+     "id": "hn_50894248",
+     "title": "No home",
+     "url": "https://ethanmarcotte.com/wrote/no-home/",
+     "raw_score": 463,
+     "extra": {
+      "comments": 176
+     },
+     "score": 3.82
+    },
+    {
+     "source": "hackernews",
+     "id": "hn_50895419",
+     "title": "Technical Review at Oxide",
+     "url": "https://rfd.shared.oxide.computer/rfd/0801",
+     "raw_score": 394,
+     "extra": {
+      "comments": 122
+     },
+     "score": 0.0
+    },
+    {
+     "source": "github_trending",
+     "id": "gh_walidboulanouar/freefall",
+     "title": "walidboulanouar/freefall",
+     "url": "https://github.com/walidboulanouar/freefall",
+     "raw_score": 1626,
+     "extra": {
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "language": "Python"
+     },
+     "score": 100.0
+    },
+    {
+     "source": "github_trending",
+     "id": "gh_cayden970207/nb3-pixel-character-craft",
+     "title": "cayden970207/nb3-pixel-character-craft",
+     "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+     "raw_score": 750,
+     "extra": {
+      "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
+      "language": "Python"
+     },
+     "score": 32.67
+    },
+    {
+     "source": "github_trending",
+     "id": "gh_bharinosha/portfolio-analysis",
+     "title": "bharinosha/portfolio-analysis",
+     "url": "https://github.com/bharinosha/portfolio-analysis",
+     "raw_score": 482,
+     "extra": {
+      "description": "Portfolio analysis for US stocks: performance metrics (CAGR, Sharpe, Sortino, max drawdown, Calmar), efficient frontier, max Sharpe and min-vol portfolios, Monte Carlo, risk parity and rebalancing. CLI + Python, live Yahoo Finance prices, no API key.",
+      "language": "Python"
+     },
+     "score": 12.07
+    },
+    {
+     "source": "github_trending",
+     "id": "gh_vanwayplus/open_solved_jepa",
+     "title": "vanwayplus/open_solved_jepa",
+     "url": "https://github.com/vanwayplus/open_solved_jepa",
+     "raw_score": 400,
+     "extra": {
+      "description": "",
+      "language": "Python"
+     },
+     "score": 5.76
+    },
+    {
+     "source": "github_trending",
+     "id": "gh_Lunarion31/Sweep",
+     "title": "Lunarion31/Sweep",
+     "url": "https://github.com/Lunarion31/Sweep",
+     "raw_score": 388,
+     "extra": {
+      "description": "A free Mac cleaner and storage monitor",
+      "language": "Swift"
+     },
+     "score": 4.84
+    },
+    {
+     "source": "github_trending",
+     "id": "gh_saadkamal/opensky",
+     "title": "saadkamal/opensky",
+     "url": "https://github.com/saadkamal/opensky",
+     "raw_score": 345,
+     "extra": {
+      "description": "An experimental open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text. I built Opensky with GPT-6.3 Astra in Codex.",
+      "language": "JavaScript"
+     },
+     "score": 1.54
+    },
+    {
+     "source": "github_trending",
+     "id": "gh_RitOnchain/awesome-free-fable",
+     "title": "RitOnchain/awesome-free-fable",
+     "url": "https://github.com/RitOnchain/awesome-free-fable",
+     "raw_score": 339,
+     "extra": {
+      "description": "Run a free, local coding AI distilled from Fable 5's coding traces: step-by-step setup for llama.cpp, VS Code and OpenCode. No API key.",
+      "language": "Python"
+     },
+     "score": 1.08
+    },
+    {
+     "source": "github_trending",
+     "id": "gh_ds-kimi/keytremor",
+     "title": "ds-kimi/keytremor",
+     "url": "https://github.com/ds-kimi/keytremor",
+     "raw_score": 325,
+     "extra": {
+      "description": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
+      "language": "Python"
+     },
+     "score": 0.0
+    },
+    {
+     "source": "rss:eetimes",
+     "id": "rss_eetimes_1810399094951699002",
+     "title": "South Holland’s Quantum Ambition: Give the Science Room to Grow",
+     "url": "https://www.eetimes.com/south-hollands-quantum-ambition-give-the-science-room-to-grow/",
+     "raw_score": 6,
+     "extra": {
+      "feed_label": "EE Times（半導體／電子產業）",
+      "category_hint": "科技業觀察（半導體供應鏈）"
+     },
+     "score": 100.0
+    },
+    {
+     "source": "rss:eetimes",
+     "id": "rss_eetimes_8981738058574938044",
+     "title": "PCIM Asia New Delhi: AI Data Centers Drive Changes in Power Electronics Design",
+     "url": "https://www.eetimes.com/pcim-asia-new-delhi-ai-data-centers-drive-changes-in-power-electronics-design/",
+     "raw_score": 5,
+     "extra": {
+      "feed_label": "EE Times（半導體／電子產業）",
+      "category_hint": "科技業觀察（半導體供應鏈）"
+     },
+     "score": 80.0
+    },
+    {
+     "source": "rss:eetimes",
+     "id": "rss_eetimes_1609348443528610389",
+     "title": "Vision and Connectivity for Autonomous Agricultural Machinery",
+     "url": "https://www.eetimes.com/vision-and-connectivity-for-autonomous-agricultural-machinery/",
+     "raw_score": 4,
+     "extra": {
+      "feed_label": "EE Times（半導體／電子產業）",
+      "category_hint": "科技業觀察（半導體供應鏈）"
+     },
+     "score": 60.0
+    },
+    {
+     "source": "rss:eetimes",
+     "id": "rss_eetimes_1215049737311818340",
+     "title": "CES 2027: EMASS Shows Always-On Edge AI for Battery-Powered Devices",
+     "url": "https://www.eetimes.com/ces-2027-emass-shows-always-on-edge-ai-for-battery-powered-devices/",
+     "raw_score": 3,
+     "extra": {
+      "feed_label": "EE Times（半導體／電子產業）",
+      "category_hint": "科技業觀察（半導體供應鏈）"
+     },
+     "score": 40.0
+    },
+    {
+     "source": "rss:eetimes",
+     "id": "rss_eetimes_1755526478666238167",
+     "title": "Arm Challenges x86’s CPU Dominance in the Agentic AI Era",
+     "url": "https://www.eetimes.com/arm-challenges-x86-cpu-dominance-in-the-agentic-ai-era/",
+     "raw_score": 2,
+     "extra": {
+      "feed_label": "EE Times（半導體／電子產業）",
+      "category_hint": "科技業觀察（半導體供應鏈）"
+     },
+     "score": 20.0
+    },
+    {
+     "source": "rss:eetimes",
+     "id": "rss_eetimes_2120940390990225022",
+     "title": "Volkswagen to Design In-house Chips to Bolster AI, SDV Platforms",
+     "url": "https://www.eetimes.com/volkswagen-to-design-in-house-chips-to-bolster-ai-sdv-platforms/",
+     "raw_score": 1,
+     "extra": {
+      "feed_label": "EE Times（半導體／電子產業）",
+      "category_hint": "科技業觀察（半導體供應鏈）"
+     },
+     "score": 0.0
+    },
+    {
+     "source": "rss:google_news_tech_stocks",
+     "id": "rss_google_news_tech_stocks_2297228392107371476",
+     "title": "Wall St Week Ahead: Investors seek balm in tech earnings after bruising week - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWE9yZUZMTXhTYVVnY2lrZ01lNlNGY2RmeXpKWm15aFE1TEdaT0dPLVdfTzRKQlJOTE5OTTV5dVlFRGRuNmRPTGg4SlVUcVUxYjc0Uk5OYUpzZUE2Um1NcjZWZDVxYV9RR01OWDBWY3RzeTZfLVhxeWg4dHYxWTFlcmZOa2djUnFyZUs5S3hsWEQ5WS1WWHN6YUoycm9jNDFmd3pseDV6VEVaRDFlOEFJelhWZ1g?oc=5",
+     "raw_score": 6,
+     "extra": {
+      "feed_label": "Google News 搜尋：科技股市場（股市與投資，美國版）",
+      "category_hint": "股市與投資"
+     },
+     "score": 100.0
+    },
+    {
+     "source": "rss:google_news_tech_stocks",
+     "id": "rss_google_news_tech_stocks_4848197969506985340",
+     "title": "Stock Market Midday, Dec. 14: Markets Edge Higher as Tech Steadies, Oracle Gains Ahead of Earnings - The Motley Fool",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNTmloanBIckZmejVjRWV3a0NrVi1NSGhydXNQN0ZueEFRVEtDTjhHRHJBcE5ac3hUOVRpbENtdU15SVJsaG9EU1F5dVBPZ010N0RSUTFBRl9ka0FvNWt4aG5FTEI4WmtWUFgxaVJlQ3NxeXEzLWF5dlRLVERvd2dkTnF6R004MDh1YS0tNmZSUlUtTkYyMUFpa3JzR2JLeGxzNmNkN3VjaDFGczRfQkM4OV9RS0J5NHpMbnFpVlV3bEtpVFFXNGt3Qm9pVTlxLTJNcE9WNEFucXRjWDBDRDljUzFLTXdCR3pqMjNZ?oc=5",
+     "raw_score": 5,
+     "extra": {
+      "feed_label": "Google News 搜尋：科技股市場（股市與投資，美國版）",
+      "category_hint": "股市與投資"
+     },
+     "score": 80.0
+    },
+    {
+     "source": "rss:google_news_tech_stocks",
+     "id": "rss_google_news_tech_stocks_1490884656050883580",
+     "title": "European shares fall on fresh AI headwinds from Oracle earnings - Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQa2t2ZVFtRUZwS3ppYzlzX01CQW9GMlVTTXNmRlB2YmFIRlQ5T2hoUEE3Tk5lTlIxOWJHTGYtNnhjZDZiOVVBdVhXa3ZEUGsxd1o0RVhTN192b2tTQ21kcVNEWS1JYTFKbGRIbjVXbWhkZU9zczMtNFNGTDN2NVZxOENiZGJwam5oWEdUTllFOWdVbHFoLVM1MmRn?oc=5",
+     "raw_score": 4,
+     "extra": {
+      "feed_label": "Google News 搜尋：科技股市場（股市與投資，美國版）",
+      "category_hint": "股市與投資"
+     },
+     "score": 60.0
+    },
+    {
+     "source": "rss:google_news_tech_stocks",
+     "id": "rss_google_news_tech_stocks_1811422569066954774",
+     "title": "Why Has the US Stock Market Gotten so Volatile? - Morningstar",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ0FWS2VBa1owdUhqMDJmTjc3YlhMTHdTbU9Dd0VLX0lLSjRHMGlOZkEyMGsxZnUxcmpiQmJIdVcxdm01ZFJsR3pPVmpROEt5R3M2bElFTDU5WDRpamMzT21Xam8tWHFXVEZnTjljNjVqY195RWhLbnEzeHB3VmRPREk0WE42Z0xQQlpfOA?oc=5",
+     "raw_score": 3,
+     "extra": {
+      "feed_label": "Google News 搜尋：科技股市場（股市與投資，美國版）",
+      "category_hint": "股市與投資"
+     },
+     "score": 40.0
+    },
+    {
+     "source": "rss:google_news_tech_stocks",
+     "id": "rss_google_news_tech_stocks_4330333999295949953",
+     "title": "Nvidia and other AI stocks recover more of their losses as Wall Street's winning streak hits 3 days - AP News",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVkxoYnVCckxrU25XWW1GUnFTZC1ER1ZhY3M5OEVrX1FwRmJfRXN6Ql9fdktwdk1kZzcwZ011YXZfckFUaDk5eElPUGNFRmI3bC0tVjdNejdadl8xc1ZYeWpTTjgyUkx4RDF3aEs3N2RlcGxrMG1KUlBrOU5wZ042SnRQaXV0dUhyejFaY3ZGOFozUEU?oc=5",
+     "raw_score": 2,
+     "extra": {
+      "feed_label": "Google News 搜尋：科技股市場（股市與投資，美國版）",
+      "category_hint": "股市與投資"
+     },
+     "score": 20.0
+    },
+    {
+     "source": "rss:google_news_tech_stocks",
+     "id": "rss_google_news_tech_stocks_8723412792428259680",
+     "title": "Dow Jones Futures Rise, Anthropic Falls On OpenAI, IPO Lockup Expiry. Oracle, Micron Earnings Ahead. - Investor's Business Daily",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcUFMVVZWRWMzc2FHdk96NDV3cFFETUVrM0tQbGlucVdYbFdVWjNlTktXak1ib3Z5S3dFbUt6UnNydTQtd2ZzWF9mZ2V4RHJLalhjNDBYMGZpQVFtUjB0cXlLdEFUbUJ3eGw4X1ZoVHJBRGkwNHl0Zk5wOWxpX25aUS1yTVc3OFhZQ0lQQmVsMDlXUjVSVXFENE04VG1kb3FUT0NaaU5SVk5wMmlTS2NuZ29zYzU?oc=5",
+     "raw_score": 1,
+     "extra": {
+      "feed_label": "Google News 搜尋：科技股市場（股市與投資，美國版）",
+      "category_hint": "股市與投資"
+     },
+     "score": 0.0
+    },
+    {
+     "source": "rss:google_news_taiwan_semicon_stocks",
+     "id": "rss_google_news_taiwan_semicon_stocks_7733939967793774706",
+     "title": "全球半導體今年總產值預計突破1.6兆美元，硬體與封裝訂單維持穩定-財經焦點情報站 - CMoney投資網誌",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNalphai13M1dtWjNhbFpfbjVDbDdhbmVlMm9obGR3aWtJRUxyREhRZTJqVFd4TFhqX0lwMVZxd0JjTVgyWTBLZnQ2bDdNbTA3eU9SZGlBaC10SkFSU0xrdlVDbjl3WXkzaEpTNW44ekhqalptM1pLYUpRenZPYXJTOW13?oc=5",
+     "raw_score": 6,
+     "extra": {
+      "feed_label": "Google News 搜尋：半導體供應鏈／台股（台灣視角）",
+      "category_hint": "科技業觀察（半導體供應鏈）／股市與投資，台灣視角"
+     },
+     "score": 100.0
+    },
+    {
+     "source": "rss:google_news_taiwan_semicon_stocks",
+     "id": "rss_google_news_taiwan_semicon_stocks_4929886753179992443",
+     "title": "半導體股逆風、小資族買氣不退燒！6檔半導體ETF零股人數攀高4檔還能季季領息- 日報 - 工商時報",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MNW1CSTRyS0VOcDlDUUhqTmgxRFV1TFdlYVB1aDVlS3Yzb3Fmb1VkWDlLWnRiMkgtN3NBSk9WSzFOd0JMRzJPRlRqMW9BU2Z6RjVXc3RzNVZvaTFSelVJ?oc=5",
+     "raw_score": 5,
+     "extra": {
+      "feed_label": "Google News 搜尋：半導體供應鏈／台股（台灣視角）",
+      "category_hint": "科技業觀察（半導體供應鏈）／股市與投資，台灣視角"
+     },
+     "score": 80.0
+    },
+    {
+     "source": "rss:google_news_taiwan_semicon_stocks",
+     "id": "rss_google_news_taiwan_semicon_stocks_5378757548546751814",
+     "title": "半導體ETF跌不退人氣！「6檔零股」股東突破萬人、4檔季配息 法人看好2027年AI新一波爆發 - FTNN 新聞網",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1RZGJyV1RNMUYwMDFOVXFaZXdFZGhPNHg0YkVEd19fM0JLQlgxc2ZERmhnOFJfZXRhVGVEVzlyYmxWVHE4R0gtT0ZwWQ?oc=5",
+     "raw_score": 4,
+     "extra": {
+      "feed_label": "Google News 搜尋：半導體供應鏈／台股（台灣視角）",
+      "category_hint": "科技業觀察（半導體供應鏈）／股市與投資，台灣視角"
+     },
+     "score": 60.0
+    },
+    {
+     "source": "rss:google_news_taiwan_semicon_stocks",
+     "id": "rss_google_news_taiwan_semicon_stocks_4569576872776729991",
+     "title": "輝達突停供中國4款AI晶片！台積電營收暴增仍遭血洗 台股重摔逾千點 - 壹蘋新聞網",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQLW5oOF84THlzNEVOUTBYTWx3RTZVWVBaYXF4YURkVi1veTVmNXhPWEJDdU96NWI1bXNzY3JvcU92SWhaTmJRY2x4UU5nWUZtV0JYSEloUm5mNVJXd3NxYnpxb3o2OWN3LWZiY0t0eDdpYWxrTktLQWNmdHI4Y2M3VmRn?oc=5",
+     "raw_score": 3,
+     "extra": {
+      "feed_label": "Google News 搜尋：半導體供應鏈／台股（台灣視角）",
+      "category_hint": "科技業觀察（半導體供應鏈）／股市與投資，台灣視角"
+     },
+     "score": 40.0
+    },
+    {
+     "source": "rss:google_news_taiwan_semicon_stocks",
+     "id": "rss_google_news_taiwan_semicon_stocks_4487721050382040891",
+     "title": "這家公司股票將跑贏輝達、超微 魏哲家也重視其重要性 - 自由財經",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wRm9LUVVXaUQxdXFyS2FtVnFXcDUxRTByVFNuQkdYM1hDMXBqRnhWN3R5WUZBZ1Nzd2hrVkdtR2hRWERGWmRQNENmV3JpNjJVRkxjdE5sOW10VHFkbDRUMXozQkbSAWRBVV95cUxNMEZvS1FVV2lEMXVxckthbVZxV3A1MUUwclRTbkJHWDNYQzFwakZ4Vjd0eVlGQWdTc3doa1ZHbUdoUVhERlpkUDRDZldyaTYyVUZMY3RObDltdFRxZGw0VDF6M0JG?oc=5",
+     "raw_score": 2,
+     "extra": {
+      "feed_label": "Google News 搜尋：半導體供應鏈／台股（台灣視角）",
+      "category_hint": "科技業觀察（半導體供應鏈）／股市與投資，台灣視角"
+     },
+     "score": 20.0
+    },
+    {
+     "source": "rss:google_news_taiwan_semicon_stocks",
+     "id": "rss_google_news_taiwan_semicon_stocks_7580076009396916391",
+     "title": "ETF前十大持股攤開看 00998A以歐洲銀行切入台股AI之外的配置 - 蕃新聞",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1SWEFIc1N0aFFSbzhXa09LQnRzbHhpc2xDalBLcVpubGJaVzJBY19ET3RGbjdDS0ltSlZ1czA0X0RZVUYzZ1pOM2VEa1FjMGkyWkE?oc=5",
+     "raw_score": 1,
+     "extra": {
+      "feed_label": "Google News 搜尋：半導體供應鏈／台股（台灣視角）",
+      "category_hint": "科技業觀察（半導體供應鏈）／股市與投資，台灣視角"
+     },
+     "score": 0.0
+    }
+   ]
   }
  ]
 }
