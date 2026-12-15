@@ -72,3 +72,4 @@
 | 2026-12-10 | A Life of Compounding（複利人生）｜AI創作歌曲・致敬股神巴菲特的美式民謠敘事曲 | YouTube 上架（ChouAP Tunes 第 46 首） | https://youtu.be/jwmQuzzKTCk | 僅記錄公開連結 |
 | 2026-12-11 | 妳是我的光（You Are My Light）｜AI創作歌曲・獻給老婆與她的醫護團隊 | YouTube 上架（南得呦 第 48 首） | https://youtu.be/_rOlsymQa1E | 僅記錄公開連結 |
 | 2026-12-14 | 不捨的祝福｜AI創作歌曲・南得呦：燈熄了，星光還在，愛還在 | YouTube 上架（南得呦 第 47 首） | https://youtu.be/L2bl13M_BXo | 僅記錄公開連結 |
+| 2026-12-15 | 不動如山｜AI創作歌曲・台積電 ADR 重挫之夜的熱血搖滾男女對唱 | YouTube 上架（ChouAP Tunes 第 50 首） | https://youtu.be/zJx52xVHPxE | 僅記錄公開連結 |
