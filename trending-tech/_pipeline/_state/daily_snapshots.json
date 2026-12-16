@@ -810,6 +810,411 @@
      "score": 0.0
     }
    ]
+  },
+  {
+   "date": "2026-12-16",
+   "items": [
+    {
+     "source": "hackernews",
+     "id": "hn_50906571",
+     "title": "Researcher releases iOS zero-day after no response from Apple",
+     "url": "https://github.com/lostfnm/hotd0g",
+     "raw_score": 2059,
+     "extra": {
+      "comments": 1048
+     },
+     "score": 100.0
+    },
+    {
+     "source": "hackernews",
+     "id": "hn_50909348",
+     "title": "OpenPilot 1.0",
+     "url": "https://blog.comma.ai/openpilot1.0/",
+     "raw_score": 771,
+     "extra": {
+      "comments": 293
+     },
+     "score": 26.19
+    },
+    {
+     "source": "hackernews",
+     "id": "hn_50913048",
+     "title": "We call upon Congress to protect open source and open-weight A.I.",
+     "url": "https://openintelligence.foundation/protect-open-models/",
+     "raw_score": 670,
+     "extra": {
+      "comments": 243
+     },
+     "score": 20.4
+    },
+    {
+     "source": "hackernews",
+     "id": "hn_50912948",
+     "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+     "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+     "raw_score": 523,
+     "extra": {
+      "comments": 105
+     },
+     "score": 11.98
+    },
+    {
+     "source": "hackernews",
+     "id": "hn_50905666",
+     "title": "Go Contributions in the LLM Era",
+     "url": "https://go.dev/blog/llm-era",
+     "raw_score": 399,
+     "extra": {
+      "comments": 139
+     },
+     "score": 4.87
+    },
+    {
+     "source": "hackernews",
+     "id": "hn_50910525",
+     "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+     "url": "https://www.health100.com/phr_privacy_policy",
+     "raw_score": 364,
+     "extra": {
+      "comments": 103
+     },
+     "score": 2.87
+    },
+    {
+     "source": "hackernews",
+     "id": "hn_50911482",
+     "title": "Gemini Decision 2",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+     "raw_score": 357,
+     "extra": {
+      "comments": 103
+     },
+     "score": 2.46
+    },
+    {
+     "source": "hackernews",
+     "id": "hn_50908326",
+     "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+     "url": "https://news.ycombinator.com/item?id=50908326",
+     "raw_score": 314,
+     "extra": {
+      "comments": 260
+     },
+     "score": 0.0
+    },
+    {
+     "source": "github_trending",
+     "id": "gh_walidboulanouar/freefall",
+     "title": "walidboulanouar/freefall",
+     "url": "https://github.com/walidboulanouar/freefall",
+     "raw_score": 10512,
+     "extra": {
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "language": "Python"
+     },
+     "score": 100.0
+    },
+    {
+     "source": "github_trending",
+     "id": "gh_saadkamal/opensky",
+     "title": "saadkamal/opensky",
+     "url": "https://github.com/saadkamal/opensky",
+     "raw_score": 1295,
+     "extra": {
+      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "language": "JavaScript"
+     },
+     "score": 9.32
+    },
+    {
+     "source": "github_trending",
+     "id": "gh_ds-kimi/keytremor",
+     "title": "ds-kimi/keytremor",
+     "url": "https://github.com/ds-kimi/keytremor",
+     "raw_score": 542,
+     "extra": {
+      "description": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
+      "language": "Python"
+     },
+     "score": 1.91
+    },
+    {
+     "source": "github_trending",
+     "id": "gh_vanwayplus/open_solved_jepa",
+     "title": "vanwayplus/open_solved_jepa",
+     "url": "https://github.com/vanwayplus/open_solved_jepa",
+     "raw_score": 517,
+     "extra": {
+      "description": "",
+      "language": "Python"
+     },
+     "score": 1.66
+    },
+    {
+     "source": "github_trending",
+     "id": "gh_IdentityCop/car-negotiation-skill",
+     "title": "IdentityCop/car-negotiation-skill",
+     "url": "https://github.com/IdentityCop/car-negotiation-skill",
+     "raw_score": 517,
+     "extra": {
+      "description": "",
+      "language": ""
+     },
+     "score": 1.66
+    },
+    {
+     "source": "github_trending",
+     "id": "gh_RitOnchain/awesome-free-fable",
+     "title": "RitOnchain/awesome-free-fable",
+     "url": "https://github.com/RitOnchain/awesome-free-fable",
+     "raw_score": 428,
+     "extra": {
+      "description": "Run a free, local coding AI distilled from Fable 5's coding traces: step-by-step setup for llama.cpp, VS Code and OpenCode. No API key.",
+      "language": "Python"
+     },
+     "score": 0.79
+    },
+    {
+     "source": "github_trending",
+     "id": "gh_icodehq/icode-dive",
+     "title": "icodehq/icode-dive",
+     "url": "https://github.com/icodehq/icode-dive",
+     "raw_score": 425,
+     "extra": {
+      "description": "Open-source alternative to OpenAI Skydive: local-first, cross-platform computer-use runtime.",
+      "language": "Go"
+     },
+     "score": 0.76
+    },
+    {
+     "source": "github_trending",
+     "id": "gh_geohot0199/JEPA",
+     "title": "geohot0199/JEPA",
+     "url": "https://github.com/geohot0199/JEPA",
+     "raw_score": 348,
+     "extra": {
+      "description": "Here is it what you need. ",
+      "language": "Python"
+     },
+     "score": 0.0
+    },
+    {
+     "source": "rss:eetimes",
+     "id": "rss_eetimes_6847128225830117929",
+     "title": "Where Battery-Free Edge Vision Works and Where the Physics Fails",
+     "url": "https://www.eetimes.com/where-battery-free-edge-vision-works-and-where-the-physics-fails/",
+     "raw_score": 6,
+     "extra": {
+      "feed_label": "EE Times（半導體／電子產業）",
+      "category_hint": "科技業觀察（半導體供應鏈）"
+     },
+     "score": 100.0
+    },
+    {
+     "source": "rss:eetimes",
+     "id": "rss_eetimes_1904886606370273659",
+     "title": "Broadcom Bets on a Bigger Market for Custom AI Chips",
+     "url": "https://www.eetimes.com/broadcom-bets-on-a-bigger-market-for-custom-ai-chips/",
+     "raw_score": 5,
+     "extra": {
+      "feed_label": "EE Times（半導體／電子產業）",
+      "category_hint": "科技業觀察（半導體供應鏈）"
+     },
+     "score": 80.0
+    },
+    {
+     "source": "rss:eetimes",
+     "id": "rss_eetimes_8728147200502012122",
+     "title": "Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs",
+     "url": "https://www.eetimes.com/power-integrations-launches-railway-grade-gate-driver-for-high-voltage-igbts/",
+     "raw_score": 4,
+     "extra": {
+      "feed_label": "EE Times（半導體／電子產業）",
+      "category_hint": "科技業觀察（半導體供應鏈）"
+     },
+     "score": 60.0
+    },
+    {
+     "source": "rss:eetimes",
+     "id": "rss_eetimes_1088633262162640487",
+     "title": "Research on the “Huaqiangbei Shanzhai (knockoff) Mobile Phone”",
+     "url": "https://www.eetimes.com/research-on-the-huaqiangbei-shanzhai-knockoff-mobile-phone/",
+     "raw_score": 3,
+     "extra": {
+      "feed_label": "EE Times（半導體／電子產業）",
+      "category_hint": "科技業觀察（半導體供應鏈）"
+     },
+     "score": 40.0
+    },
+    {
+     "source": "rss:eetimes",
+     "id": "rss_eetimes_2225484149034519774",
+     "title": "Designing What’s Next: Breaking Down Silos for the Future of 3D IC",
+     "url": "https://www.eetimes.com/designing-whats-next-breaking-down-silos-for-the-future-of-3d-ic/",
+     "raw_score": 2,
+     "extra": {
+      "feed_label": "EE Times（半導體／電子產業）",
+      "category_hint": "科技業觀察（半導體供應鏈）"
+     },
+     "score": 20.0
+    },
+    {
+     "source": "rss:eetimes",
+     "id": "rss_eetimes_1675712511041700273",
+     "title": "The 24-Month Vehicle: Rethinking Automotive Development",
+     "url": "https://www.eetimes.com/the-24-month-vehicle-rethinking-automotive-development/",
+     "raw_score": 1,
+     "extra": {
+      "feed_label": "EE Times（半導體／電子產業）",
+      "category_hint": "科技業觀察（半導體供應鏈）"
+     },
+     "score": 0.0
+    },
+    {
+     "source": "rss:google_news_tech_stocks",
+     "id": "rss_google_news_tech_stocks_6003375911596850467",
+     "title": "Asian stocks are mixed after losses in major technology stocks deepen on Wall St - Audacy",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZVdKTnJpbTdNa2hZRzN2MkRwVjQybXFYQ1k2SDFiWkt0Uk1SYVM4X2xPd1RMbWxTUktwdzdKWXJETXB3M1UzMWQwVllra1p5dVNYT25TSURrMkFMODZRMU5Nb2JPYUszN0JRWHpYMEJSdVRZOENGNzJUWGtEMF9FX2cwUDllSDRvWFZmT19pd3dUSGh2RVBDcGlJa2IyTUR1bEc0VmMwZ1p2TExvR2c?oc=5",
+     "raw_score": 6,
+     "extra": {
+      "feed_label": "Google News 搜尋：科技股市場（股市與投資，美國版）",
+      "category_hint": "股市與投資"
+     },
+     "score": 100.0
+    },
+    {
+     "source": "rss:google_news_tech_stocks",
+     "id": "rss_google_news_tech_stocks_8872026415896434715",
+     "title": "Stocks fall again on Wall Street as Big Tech remains unsteady - AP News",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcUk4ZHhfOGFCcG5ncmd5Yl8wcVA3cmZoOFVfcVlGa2lVVWlfTFN5UHZ0U3NGNTVDMDJtMlpad0FfZXJ4WUVZTnQxZ3J6WWQyajc0LUY3QVhCaWVCVHlvU3VVZFl0b09UY3BRT21FV2RjTE8tdEdncFhlUmk0WHZPaVdTZndNNXd0WDR3SC01Mm9paGs?oc=5",
+     "raw_score": 5,
+     "extra": {
+      "feed_label": "Google News 搜尋：科技股市場（股市與投資，美國版）",
+      "category_hint": "股市與投資"
+     },
+     "score": 80.0
+    },
+    {
+     "source": "rss:google_news_tech_stocks",
+     "id": "rss_google_news_tech_stocks_6591831360349200350",
+     "title": "Stock Market Today, Dec. 14: S&P 500 Sinks 1% as Oracle Earnings Raise the Stakes for Micron and the AI Trade - Nasdaq",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMlBRRGVXNGZ5X2cwXzJucVJPd3Z4X29UUmRRS2x4c2U4Nko3VTFVSVpiTjNtSlk1YkRJYmFfeDFnb0lRMy1yRFpTaDRkZXQ3cE1XWlIwOG1XQ2FyZTBFdVN5V01HUmY3RWlwN3BkSk9ZaUZtRlhWVHlwZmNJdlR0TG9VdVBORVVQYnNHaHEzUzV4cktOOGlCU0ZjSUxlcnpiZVRWT1JyNkl4WUx2RDdBcVZMM2l6NGhnWFhBd2FB?oc=5",
+     "raw_score": 4,
+     "extra": {
+      "feed_label": "Google News 搜尋：科技股市場（股市與投資，美國版）",
+      "category_hint": "股市與投資"
+     },
+     "score": 60.0
+    },
+    {
+     "source": "rss:google_news_tech_stocks",
+     "id": "rss_google_news_tech_stocks_3755691745742183857",
+     "title": "Five Key Market Events This Week: AI Stocks, Technology Earnings, Central Bank Decisions and US Inflation - Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWmQ0LW9xMjFRaDZIdC1IQlFWQUVlczViU1ExUjA4elB6SVlvZWtMWTFaOVlOd2o0T1AyV3lMOVlFRVZMS1BVU2UwUWJyMFJhbVBISzVMV3pjMkEzdUM1Z3lnOVduU3FKNFNOREd3OEo5NkpxcG5NVGN3Z2VUTXRMTGZqZTNmdGNLMTNxbngxQWZPYTdCdTNR?oc=5",
+     "raw_score": 3,
+     "extra": {
+      "feed_label": "Google News 搜尋：科技股市場（股市與投資，美國版）",
+      "category_hint": "股市與投資"
+     },
+     "score": 40.0
+    },
+    {
+     "source": "rss:google_news_tech_stocks",
+     "id": "rss_google_news_tech_stocks_4158259676182026143",
+     "title": "Wall St Week Ahead: Investors seek balm in tech earnings after bruising week - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWE9yZUZMTXhTYVVnY2lrZ01lNlNGY2RmeXpKWm15aFE1TEdaT0dPLVdfTzRKQlJOTE5OTTV5dVlFRGRuNmRPTGg4SlVUcVUxYjc0Uk5OYUpzZUE2Um1NcjZWZDVxYV9RR01OWDBWY3RzeTZfLVhxeWg4dHYxWTFlcmZOa2djUnFyZUs5S3hsWEQ5WS1WWHN6YUoycm9jNDFmd3pseDV6VEVaRDFlOEFJelhWZ1g?oc=5",
+     "raw_score": 2,
+     "extra": {
+      "feed_label": "Google News 搜尋：科技股市場（股市與投資，美國版）",
+      "category_hint": "股市與投資"
+     },
+     "score": 20.0
+    },
+    {
+     "source": "rss:google_news_tech_stocks",
+     "id": "rss_google_news_tech_stocks_3275710399944565382",
+     "title": "Oracle Stock Rallies As Tech Giant's Revenue Jumps 38% - Investor's Business Daily",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONXA2SzV0NTdEUnROTll0MU5rRzJhcmJ6bDA1MFZIVTZGdF8xNkZlbVVlYkk4b0RlR1ZyaTBsOVhrc0lDRzRRZDkyNmJtUmxfeDdMSVVVNDZBT0pTbnZNY1VxcUJrMlFFazhPRDJHeVBIV2hkV1c5ZWo2RlZ2ejZpMjNPUTUwQjY0cTlJ?oc=5",
+     "raw_score": 1,
+     "extra": {
+      "feed_label": "Google News 搜尋：科技股市場（股市與投資，美國版）",
+      "category_hint": "股市與投資"
+     },
+     "score": 0.0
+    },
+    {
+     "source": "rss:google_news_taiwan_semicon_stocks",
+     "id": "rss_google_news_taiwan_semicon_stocks_6891451359327594575",
+     "title": "台股震盪中找機會！法人看好亞洲半導體 點名 ASIC、CoWoS、PCB - udn",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpVUk3Sm1WTHh2OXZGNFZlMktZUloyeVdxREllc1c1RW1md3dmSXJkMzgxS2s2bXJxUW9oeUMyU1VsQVdhemFsWWFqcTlBTGtr0gFWQVVfeXFMT2w1WHFubV8zbFZIZ284Zi13TUlwMUpFMG9Fd3BDVUFkSE83TlMzdzR6Sk50eEdrRTZJT0FnOW5vQ1Vra2NBd2NpaXc3WTkySFZQbGRWcXc?oc=5",
+     "raw_score": 6,
+     "extra": {
+      "feed_label": "Google News 搜尋：半導體供應鏈／台股（台灣視角）",
+      "category_hint": "科技業觀察（半導體供應鏈）／股市與投資，台灣視角"
+     },
+     "score": 100.0
+    },
+    {
+     "source": "rss:google_news_taiwan_semicon_stocks",
+     "id": "rss_google_news_taiwan_semicon_stocks_1881122597554410906",
+     "title": "AI供應鏈訂單偏強，毛利率撐得起這波評價嗎-林彥廷看盤室 - CMoney投資網誌",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSmhYZFlZNk1tTVN2czNyelRCMUVGU1N4Z1NNU1c3SzU1WkJjUHZLalVxVWJSTThrZkFFczR5WTY4Q3dhTmJ1UDZDT3FFMW1ocU5Ma0ZydlNsTnZZajlKaVRMT0EwS1VKVUVfUWVCUjFVaGVsN2E3NVJPV0RfU0hkeTdjMA?oc=5",
+     "raw_score": 5,
+     "extra": {
+      "feed_label": "Google News 搜尋：半導體供應鏈／台股（台灣視角）",
+      "category_hint": "科技業觀察（半導體供應鏈）／股市與投資，台灣視角"
+     },
+     "score": 80.0
+    },
+    {
+     "source": "rss:google_news_taiwan_semicon_stocks",
+     "id": "rss_google_news_taiwan_semicon_stocks_8289001805125874328",
+     "title": "台股市值前10大洗牌！台積電暴增30倍 4家新崛起 4家消失 - Newtalk新聞",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15T01kYldBVGNZdWtjUzdGWGVaMFo4T1FicDB6Y0Z3cjBiNWVJamJjUUdqVVpfVm9PcjFwU3E1Z2xrVVJSTWJkdmpGMHF0SnhMSW91eWdGbTNTTVE?oc=5",
+     "raw_score": 4,
+     "extra": {
+      "feed_label": "Google News 搜尋：半導體供應鏈／台股（台灣視角）",
+      "category_hint": "科技業觀察（半導體供應鏈）／股市與投資，台灣視角"
+     },
+     "score": 60.0
+    },
+    {
+     "source": "rss:google_news_taiwan_semicon_stocks",
+     "id": "rss_google_news_taiwan_semicon_stocks_1940418141191382419",
+     "title": "這家公司股票將跑贏輝達、超微 魏哲家也重視其重要性 - 自由財經",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QWVVLYTU4Y041MEFNNndUMDVwMWZha0JQc1ZLRlg2U0g3LVBlbEU0V0kzdDZRUEdELXlOSWVRRTdmd1AyT1VkNjZBbGZxUER4VlFaWmRUTXV6NW5uZVo40gFkQVVfeXFMTTBGb0tRVVdpRDF1cXJLYW1WcVdwNTFFMHJUU25CR1gzWEMxcGpGeFY3dHlZRkFnU3N3aGtWR21HaFFYREZaZFA0Q2ZXcmk2MlVGTGN0Tmw5bXRUcWRsNFQxejNCRg?oc=5",
+     "raw_score": 3,
+     "extra": {
+      "feed_label": "Google News 搜尋：半導體供應鏈／台股（台灣視角）",
+      "category_hint": "科技業觀察（半導體供應鏈）／股市與投資，台灣視角"
+     },
+     "score": 40.0
+    },
+    {
+     "source": "rss:google_news_taiwan_semicon_stocks",
+     "id": "rss_google_news_taiwan_semicon_stocks_1408771460586547479",
+     "title": "大東電鎖定美國半導體及AIDC市場 拚明年海外營收比重達10% - 鉅亨網",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5wLVhkYnlwTTctX2V0dWgxaDBncks1LTNWXzB3QWJESnhYWjFHbFVNS3hXMnlMYjRlSm5fQWFSQ2twR3ZTODh1ZzF5cENCS00?oc=5",
+     "raw_score": 2,
+     "extra": {
+      "feed_label": "Google News 搜尋：半導體供應鏈／台股（台灣視角）",
+      "category_hint": "科技業觀察（半導體供應鏈）／股市與投資，台灣視角"
+     },
+     "score": 20.0
+    },
+    {
+     "source": "rss:google_news_taiwan_semicon_stocks",
+     "id": "rss_google_news_taiwan_semicon_stocks_3883324962487744152",
+     "title": "周春米連任拚產業升級 半導體供應鏈成招商新引擎 - Yahoo股市",
+     "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPZTZWb0dURGFHMl9rcEF0Tll6dmQ5eGRTTEI2blRtUDhJZWNQM18zZVJBQkt0anhvRTZNTFFkLXpPSklIN1dpc1dua3VVYnM2VHBDVGIyLVVTSTctSFBqS1E2eFlhMWlhVFk1aGd0WERpRzBxM3U0Ykl3aGNoTXV6aUZvUTJUUGlzbUtIczNvZEN6cWZhVzZCTHdNdGFwYUk0cS0wSi1qZEp2ZHhUeDNaVHJCTWJ5S2NsQm5nM1ZWUXQ1R0d4ZHBtQ3NSWnRCbVdwSG4zUDVUWEg1ckZkdUpsX0tVZ0p4WTVZbzVMbE1LOEFsMVN4RERyTHBtSFBicTlibFFEWU5LaVJySGswaUJwbl9DLXA0YUxFelBTcU85SjhtR0pTaXQ5aEk4OGxKazY2SkRVV3VRcTJkME9HWEkxZnJnMnVSUFFyczZhS3RKczZkdHNVQTg3aGNxZlVwMVR4LUVvYg?oc=5",
+     "raw_score": 1,
+     "extra": {
+      "feed_label": "Google News 搜尋：半導體供應鏈／台股（台灣視角）",
+      "category_hint": "科技業觀察（半導體供應鏈）／股市與投資，台灣視角"
+     },
+     "score": 0.0
+    }
+   ]
   }
  ]
 }
