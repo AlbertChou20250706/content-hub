@@ -74,3 +74,4 @@
 | 2026-12-14 | 不捨的祝福｜AI創作歌曲・南得呦：燈熄了，星光還在，愛還在 | YouTube 上架（南得呦 第 47 首） | https://youtu.be/L2bl13M_BXo | 僅記錄公開連結 |
 | 2026-12-15 | 不動如山｜AI創作歌曲・台積電 ADR 重挫之夜的熱血搖滾男女對唱 | YouTube 上架（ChouAP Tunes 第 50 首） | https://youtu.be/zJx52xVHPxE | 僅記錄公開連結 |
 | 2026-12-16 | 永遠的路｜AI創作歌曲・南得呦・因果人生：記憶會褪色，但愛永遠不會迷路 | YouTube 上架（南得呦 第 49 首） | https://youtu.be/IxrkJp6OAG0 | 僅記錄公開連結 |
+| 2026-12-16 | 不平安夜｜AI創作歌曲・科技業的暗黑聖誕另類搖滾男女對唱 | YouTube 上架（ChouAP Tunes 第 51 首） | https://youtu.be/-LjO-bECdFA | 僅記錄公開連結 |
