@@ -21,6 +21,17 @@ proposed — this is exactly what produced duplicate candidate PRs
 already_curated_keys() below for how a "previously curated" item is
 recognized.
 
+This script does NOT make the final pick of exactly 2 items to write up —
+that used to happen here mechanically (just slice the top 2 by score), but
+pure trending-score ranking skews heavily toward whatever a Hacker
+News/GitHub-developer audience finds exciting (e.g. a dependently-typed
+formal-verification language), which is often far too niche/specialized
+for content-hub's actual audience. So this script writes a wider POOL_SIZE
+candidate pool (see POOL_SIZE below), and PROMPT_curate.md's write-up step
+is responsible for picking the 2 most *accessible to a general audience*
+out of that pool — still "genuinely trending" (bounded by this pool), but
+not just "whatever scored highest" (2026-12-21 change).
+
 Run with: python3 rank.py
 Writes: _state/top_picks_<today>.json (consumed by PROMPT_curate.md / claude -p)
 No network access, no secrets — pure arithmetic over the already-collected
@@ -38,7 +49,12 @@ TRENDING_TECH_DIR = PIPELINE_DIR.parent
 STATE_PATH = PIPELINE_DIR / "_state" / "daily_snapshots.json"
 
 SUSTAINED_BONUS_PER_EXTRA_DAY = 0.2
-TOP_N = 2
+# How many of the top-ranked (not-yet-curated) items to hand to the write-up
+# step as candidates. The write-up step (PROMPT_curate.md) then picks
+# WRITE_UP_COUNT of these based on general-audience accessibility, not just
+# takes the top-scoring ones — see the module docstring.
+POOL_SIZE = 10
+WRITE_UP_COUNT = 2
 
 SOURCE_ID_RE = re.compile(r"<!--\s*trending-tech-source-id:\s*(\S+)\s*-->")
 SOURCE_URL_RE = re.compile(r"^>\s*來源：.*｜(\S+)\s*$", re.MULTILINE)
@@ -127,7 +143,7 @@ def main():
 
     excluded_ids, excluded_urls = already_curated_keys(TRENDING_TECH_DIR)
     ranked, excluded = rank(snapshots, excluded_ids, excluded_urls)
-    top = ranked[:TOP_N]
+    pool = ranked[:POOL_SIZE]
 
     if excluded:
         print(f"Skipped {len(excluded)} already-curated item(s) (source.md already exists for them):",
@@ -144,19 +160,22 @@ def main():
             "window": {"from": snapshots[0]["date"], "to": snapshots[-1]["date"], "days": len(snapshots)},
             "candidates_considered": len(ranked),
             "already_curated_excluded": len(excluded),
-            "top_picks": top,
+            "write_up_count": WRITE_UP_COUNT,
+            "top_picks": pool,
         },
     )
 
     print(f"Ranked {len(ranked)} distinct items across {len(snapshots)} day(s) "
           f"({snapshots[0]['date']} .. {snapshots[-1]['date']}), "
           f"{len(excluded)} excluded as already-curated.")
-    if not top:
+    if not pool:
         print("No new (not-already-curated) candidates this run — nothing to write up. "
               "This is expected if everything still in the 7-day window has already "
               "been proposed before; PROMPT_curate.md should skip opening a PR.")
-    print(f"Top {len(top)} written to {out_path.relative_to(PIPELINE_DIR.parent.parent)}:")
-    for pick in top:
+    print(f"Pool of {len(pool)} (top {POOL_SIZE} by score) written to "
+          f"{out_path.relative_to(PIPELINE_DIR.parent.parent)} for the write-up step to pick "
+          f"{WRITE_UP_COUNT} accessible ones from:")
+    for pick in pool:
         print(f"  [{pick['source']}] {pick['title']} — final_score={pick['final_score']} "
               f"(seen {pick['appearance_count']}/{len(snapshots)} days)")
 
