@@ -24,6 +24,7 @@ Dirty Wrap（CVE-2026-145930）是 Linux 核心（作業系統最底層、管理
 | 2026-12-14 | 核心穩定版修補釋出：6.1.195、6.6.165、6.12.122、6.18.68、7.3.9 |
 | 2026-12-16 | 漏洞細節與攻擊程式公開 |
 | 2026-12-17 | AlmaLinux 8／9／10 修補版進入正式套件庫 |
+| 2026-12-21 | Red Hat 發布 RHEL 8 與 RHEL 10 修補（日期與版號來自搜尋結果，見下表） |
 
 ### 各發行版修補狀態
 
@@ -33,7 +34,10 @@ Dirty Wrap（CVE-2026-145930）是 Linux 核心（作業系統最底層、管理
 | Debian 12／13 | 已修：`6.1.195-1`／`6.12.122-1` 以上 | 第三方文章，未讀到原廠頁 |
 | Ubuntu 26.04／26.10 | 修補製作中 | 原廠頁（2026-12-22 更新） |
 | Ubuntu 20.04／22.04／24.04 | 受影響，尚無修補版 | 原廠頁（2026-12-22 更新） |
-| RHEL 8／9／10 | 受影響。第三方彙整站在 12/22 列出數份含此 CVE 的 RHSA，但各站列的版本不一致 | **未能確認**，請查 Red Hat 的 RHSB-2026-024 |
+| RHEL 8 | 受影響；修補版 `4.18.0-553.201.1.el8_10` 以上（RHSA-2026:120187） | 受影響：原廠公告。版號：搜尋結果，安裝前請核對 RHSA |
+| RHEL 10 | 受影響；修補版 `6.12.0-264.29.1.el10_3` 以上（RHSA-2026:120680） | 同上 |
+| RHEL 9 | 受影響；**沒查到主線版本的修補**，第三方彙整站只列出 9.4、9.8 EUS 等延伸支援版本 | 受影響：原廠公告。其餘未能確認 |
+| OpenShift 4／5 | 受影響（節點使用 RHEL CoreOS 核心），Red Hat 另有專屬處置文件 | 原廠公告 |
 | SUSE | 截至 12/21 尚無修補版 | 第三方文章，未讀到原廠頁 |
 
 ## 為什麼值得關注（技術角度）
@@ -61,9 +65,11 @@ Dirty Wrap（CVE-2026-145930）是 Linux 核心（作業系統最底層、管理
 | `ice`、`irdma`、`i40e` | Intel E800／700 系列 | 否 |
 | `bnxt_en` | Broadcom NetXtreme-C／E | 否 |
 
-另以 22.04 套件做 `modprobe` 乾跑：設 `blacklist tls` 時，載入 `bonding` 或 `mlx5_core` 仍會把 `tls` 帶進來（擋不住）；設 `install tls /bin/false` 則擋得住，但這兩個驅動也跟著載不起來。RHEL 系列與 MLNX_OFED 版驅動沒有驗證，請用下面的指令在實機確認。
+另以 22.04 套件做 `modprobe` 乾跑：設 `blacklist tls` 時，載入 `bonding` 或 `mlx5_core` 仍會把 `tls` 帶進來（擋不住）；設 `install tls /bin/false` 則擋得住，但這兩個驅動也跟著載不起來。
 
-> **推論（未實測）**：裝了 ConnectX 或啟用 bonding 的主機，`tls` 通常一直是載入狀態。這同時符合「容器逃逸到主機」的前提，又不適合用封鎖模組來緩解，所以應該排在最優先更新核心的一批。
+**RHEL 系列也一樣**：Red Hat 公告只點名 `bonding`，但 CentOS Stream 9 與 10（RHEL 的上游）的核心設定同樣開啟 `CONFIG_MLX5_EN_TLS=y`，且 `tls` 與 `mlx5_core` 都是模組，因此 `mlx5_core` 也會相依 `tls`。RHEL 8 與 MLNX_OFED 版驅動沒有驗證，請用下面的指令在實機確認。
+
+> **推論（未實測）**：裝了 ConnectX 或啟用 bonding 的主機，`tls` 通常一直是載入狀態。Red Hat 公告指出，只要主機已載入 `tls`，預設設定的容器裡的一般程式就可能碰得到漏洞。這類主機又不適合用封鎖模組來緩解，所以應該排在最優先更新核心的一批。
 
 ### 第一步：盤點（只讀取，不改任何設定）
 
@@ -96,6 +102,12 @@ lsmod | grep -w '^tls'         # 沒有任何輸出才算生效
 ```
 
 更新核心後移除：`sudo rm /etc/modprobe.d/dirtywrap.conf`
+
+**Red Hat 的寫法不同**：公告用的是 `install tls /bin/true` 加上 `blacklist tls`，寫在 `/etc/modprobe.d/tls-blacklist.conf`。同樣擋得住，但要注意：
+
+- `/bin/true` 會讓 `modprobe tls` **看起來成功，實際上沒有載入**，所以不能看指令有沒有報錯，一定要用 `lsmod` 確認。
+- `bonding` 與 `mlx5_core` 仍然需要 `tls` 提供的函式（例如 `tls_validate_xmit_skb`），所以照樣載不起來，只是錯誤訊息會變成找不到符號（Unknown symbol），比較難聯想到是這個設定造成的。（依模組相依關係推論，未在實機測試）
+- `tls` 已載入又卸載不掉時，Red Hat 要求重開機才算生效。更新核心後同樣要移除這個設定檔。
 
 補充：
 
@@ -131,6 +143,7 @@ lsmod | grep -w '^tls'         # 沒有任何輸出才算生效
 - 研究員公告（oss-security）：https://seclists.org/oss-sec/2026/q4/1214
 - Ubuntu 原廠頁：https://ubuntu.com/security/CVE-2026-145930
 - AlmaLinux 原廠公告：https://almalinux.org/blog/2026-12-17-dirtywrap-cve-2026-145930/
-- Red Hat 公告 RHSB-2026-024：https://access.redhat.com/security/vulnerabilities/RHSB-2026-024 （本次未能開啟，請自行確認）
+- Red Hat 公告 RHSB-2026-024：https://access.redhat.com/security/vulnerabilities/RHSB-2026-024 （2026-12-23 更新版，狀態為 Ongoing；由 Albert 提供內文）
+- CentOS Stream 核心設定：https://gitlab.com/redhat/centos-stream/src/kernel/centos-stream-9 、https://gitlab.com/redhat/centos-stream/src/kernel/centos-stream-10
 - The Hacker News：https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html
 - 資安人（中文報導，2026-12-21）：https://www.informationsecurity.com.tw/
