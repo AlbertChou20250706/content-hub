@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<!-- ============================================================
+  html_report_template.html - Albert.Chou style HTML report / log
+  ============================================================
+  ChouAP.Cloud
+
+  使い方（つかいかた）:
+    1. <html data-channel="tech"> を選（えら）ぶ: tech / music / life
+    2. {{...}} を実際（じっさい）の値（あたい）に置（お）き換（か）える
+    3. ログ 1 件（けん）につき <tr> を 1 行（ぎょう）追加（ついか）する。
+       件数（けんすう）と総合判定（そうごうはんてい）は自動計算（じどうけいさん）
+  注意（ちゅうい）:
+    メッセージの & < > は必（かなら）ず &amp; &lt; &gt; に変換（へんかん）すること
+    外部（がいぶ）ファイルは不要（ふよう）。この 1 ファイルだけでオフラインでも開（ひら）ける
+
+  | Version | Date       | Changes                                      | Designer    |
+  |---------|------------|----------------------------------------------|-------------|
+  | v1.0    | 2026-12-23 | First version: logo, 3 channels, 6 log levels | Albert.Chou |
+============================================================ -->
+<html lang="en" data-channel="tech">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TOOL_NAME}} - {{TIMESTAMP}}</title>
+<style>
+/* ==========  チャンネル色（いろ）  ========== */
+:root, [data-channel="tech"] { --ground:#1d1e25; --logo-bg:#212224; --accent:#f99815; --accent-dim:#b9761a; --link:#9a5500; }
+[data-channel="music"] { --ground:#09262e; --logo-bg:#1d3037; --accent:#16e5f5; --accent-dim:#37949c; --link:#0b7285; }
+[data-channel="life"]  { --ground:#0e0e10; --logo-bg:#18181c; --accent:#e63946; --accent-dim:#9b2a34; --link:#c1121f; }
+
+/* ==========  レイアウト  ========== */
+* { box-sizing:border-box; }
+body { margin:0; background:#fff; color:#262626; font:14px/1.7 Roboto,"Noto Sans TC","Microsoft JhengHei","PingFang TC",Arial,sans-serif; }
+.page { max-width:960px; margin:0 auto; padding:16px; }
+.banner { background:var(--ground); border-radius:24px; padding:10px 16px; }
+.banner svg { display:block; width:100%; height:80px; fill:var(--accent); }
+.head { display:flex; gap:16px; margin-top:18px; }
+.logo { flex:none; width:72px; height:72px; border-radius:50%; background:var(--logo-bg); border:3px solid var(--accent); overflow:hidden; }
+.logo svg, .logo img { display:block; width:100%; height:100%; fill:var(--accent); }
+h1 { margin:0; font-size:30px; line-height:1.2; color:#0f0f0f; }
+.sub { color:#606060; }
+.sub b { color:#0f0f0f; }
+.chip { display:inline-block; margin:8px 6px 0 0; padding:6px 14px; border:0; border-radius:18px; background:#f2f2f2; color:#0f0f0f; font-family:inherit; font-size:13px; font-weight:600; line-height:1.5; }
+button.chip { cursor:pointer; }
+button.chip:hover { background:#e5e5e5; }
+:focus-visible { outline:2px solid var(--link); outline-offset:2px; }
+
+/* ==========  集計（しゅうけい）タイル  ========== */
+.tiles { display:grid; grid-template-columns:repeat(auto-fit,minmax(104px,1fr)); gap:8px; margin:18px 0 6px; }
+.tile { background:#f2f2f2; border-top:3px solid var(--accent); border-radius:12px; padding:10px 14px; }
+.tile span { font-size:12px; color:#606060; }
+.tile strong { display:block; font-size:24px; line-height:1.2; color:#0f0f0f; font-variant-numeric:tabular-nums; }
+
+/* ==========  折（お）りたたみ章（しょう）  ========== */
+details { margin-top:12px; border:1px solid #e5e5e5; border-left:4px solid var(--accent); border-radius:8px; padding:10px 14px; }
+summary { cursor:pointer; font-size:16px; font-weight:700; color:#0f0f0f; }
+.scroll { overflow-x:auto; }
+table { width:100%; border-collapse:collapse; margin-top:10px; font-size:13px; }
+th { background:var(--ground); color:#fff; text-align:left; padding:8px; border-bottom:3px solid var(--accent); }
+td { padding:8px; border-bottom:1px solid #e5e5e5; vertical-align:top; overflow-wrap:anywhere; }
+td:first-child { white-space:nowrap; }
+pre { background:#f2f2f2; border-radius:8px; padding:10px 12px; font:13px/1.6 Consolas,monospace; white-space:pre-wrap; overflow-wrap:anywhere; }
+a { color:var(--link); }
+footer { margin-top:28px; padding-top:12px; border-top:1px solid #e5e5e5; font-size:12px; color:#606060; }
+
+/* ==========  六段階（ろくだんかい）のログ色（いろ）  ========== */
+.lv { display:inline-block; min-width:56px; white-space:nowrap; padding:1px 8px; border-radius:4px; color:#fff; font-size:11px; font-weight:700; text-align:center; }
+.INFO{background:#0d6efd} .PASS{background:#198754} .WARN{background:#b8860b}
+.FAIL{background:#d63384} .ERROR{background:#8b0000} .CRIT{background:#ff0000}
+
+@media print { button.chip { display:none; } details { break-inside:avoid; } }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- ==========  バナーとロゴ  ========== -->
+  <div class="banner"><svg viewBox="0 0 960 80" preserveAspectRatio="none" aria-hidden="true"><rect x="8.5" y="38.5" width="3" height="3" rx="1.5"/><rect x="28.5" y="38" width="3" height="4" rx="1.5"/><rect x="48.5" y="38" width="3" height="4" rx="1.5"/><rect x="68.5" y="38.5" width="3" height="3" rx="1.5"/><rect x="88.5" y="37.5" width="3" height="5" rx="1.5"/><rect x="108.5" y="36" width="3" height="8" rx="1.5"/><rect x="128.5" y="36" width="3" height="8" rx="1.5"/><rect x="148.5" y="37.5" width="3" height="5" rx="1.5"/><rect x="168.5" y="33.5" width="3" height="13" rx="1.5"/><rect x="188.5" y="31" width="3" height="18" rx="1.5"/><rect x="208.5" y="33.5" width="3" height="13" rx="1.5"/><rect x="228.5" y="33.5" width="3" height="13" rx="1.5"/><rect x="248.5" y="26" width="3" height="28" rx="1.5"/><rect x="268.5" y="24.5" width="3" height="31" rx="1.5"/><rect x="288.5" y="32.5" width="3" height="15" rx="1.5"/><rect x="308.5" y="25" width="3" height="30" rx="1.5"/><rect x="328.5" y="15.5" width="3" height="49" rx="1.5"/><rect x="348.5" y="19" width="3" height="42" rx="1.5"/><rect x="368.5" y="33.5" width="3" height="13" rx="1.5"/><rect x="388.5" y="14.5" width="3" height="51" rx="1.5"/><rect x="408.5" y="7" width="3" height="66" rx="1.5"/><rect x="428.5" y="19" width="3" height="42" rx="1.5"/><rect x="448.5" y="25" width="3" height="30" rx="1.5"/><rect x="468.5" y="6.5" width="3" height="67" rx="1.5"/><rect x="488.5" y="6.5" width="3" height="67" rx="1.5"/><rect x="508.5" y="25" width="3" height="30" rx="1.5"/><rect x="528.5" y="19" width="3" height="42" rx="1.5"/><rect x="548.5" y="7" width="3" height="66" rx="1.5"/><rect x="568.5" y="14.5" width="3" height="51" rx="1.5"/><rect x="588.5" y="33.5" width="3" height="13" rx="1.5"/><rect x="608.5" y="19" width="3" height="42" rx="1.5"/><rect x="628.5" y="15.5" width="3" height="49" rx="1.5"/><rect x="648.5" y="25" width="3" height="30" rx="1.5"/><rect x="668.5" y="32.5" width="3" height="15" rx="1.5"/><rect x="688.5" y="24.5" width="3" height="31" rx="1.5"/><rect x="708.5" y="26" width="3" height="28" rx="1.5"/><rect x="728.5" y="33.5" width="3" height="13" rx="1.5"/><rect x="748.5" y="33.5" width="3" height="13" rx="1.5"/><rect x="768.5" y="31" width="3" height="18" rx="1.5"/><rect x="788.5" y="33.5" width="3" height="13" rx="1.5"/><rect x="808.5" y="37.5" width="3" height="5" rx="1.5"/><rect x="828.5" y="36" width="3" height="8" rx="1.5"/><rect x="848.5" y="36" width="3" height="8" rx="1.5"/><rect x="868.5" y="37.5" width="3" height="5" rx="1.5"/><rect x="888.5" y="38.5" width="3" height="3" rx="1.5"/><rect x="908.5" y="38" width="3" height="4" rx="1.5"/><rect x="928.5" y="38" width="3" height="4" rx="1.5"/><rect x="948.5" y="38.5" width="3" height="3" rx="1.5"/></svg></div>
+  <div class="head">
+    <!-- 本物（ほんもの）のロゴを使（つか）う場合（ばあい）: svg を <img alt="" src="data:image/png;base64,..."> に差（さ）し替（か）える -->
+    <div class="logo"><svg viewBox="0 0 72 72" aria-hidden="true"><rect x="12.5" y="31" width="4" height="10" rx="2"/><rect x="19.5" y="24" width="4" height="24" rx="2"/><rect x="26.5" y="16" width="4" height="40" rx="2"/><rect x="33.5" y="10" width="4" height="52" rx="2"/><rect x="40.5" y="19" width="4" height="34" rx="2"/><rect x="47.5" y="27" width="4" height="18" rx="2"/><rect x="54.5" y="32" width="4" height="8" rx="2"/></svg></div>
+    <div>
+      <h1 id="ch-name">Albert Biahal</h1>
+      <div class="sub"><b id="ch-handle">@AlbertBiahal</b> &bull; {{TIMESTAMP}}</div>
+      <div class="sub" id="ch-tag">Albert 的技術與自動化實戰基地</div>
+      <span class="chip">{{TOOL_NAME}} {{VERSION}}</span><span class="chip">Verdict: <span id="verdict">-</span></span>
+      <button class="chip" type="button" data-open="1">Expand all</button><button class="chip" type="button" data-open="0">Collapse all</button>
+    </div>
+  </div>
+
+  <!-- ==========  集計（自動計算）  ========== -->
+  <div class="tiles" id="tiles"></div>
+
+  <!-- ==========  1. 環境（かんきょう）  ========== -->
+  <details open>
+    <summary>1. Environment</summary>
+    <div class="scroll"><table>
+      <tr><td>Host</td><td>{{HOST}}</td></tr>
+      <tr><td>OS (auto-detected)</td><td>{{OS_NAME}}</td></tr>
+      <tr><td>Command</td><td><code>{{COMMAND}}</code></td></tr>
+      <tr><td>Designer</td><td>Albert.Chou</td></tr>
+    </table></div>
+  </details>
+
+  <!-- ==========  2. ログ（1 件 = 1 行）  ========== -->
+  <details>
+    <summary>2. Test log</summary>
+    <div class="scroll"><table class="log">
+      <thead><tr><th>Timestamp</th><th>Level</th><th>Message</th></tr></thead>
+      <tbody>
+        <tr><td>{{TIMESTAMP}}</td><td><span class="lv INFO">INFO</span></td><td>{{MESSAGE}}</td></tr>
+      </tbody>
+    </table></div>
+  </details>
+
+  <!-- ==========  3. 証拠（しょうこ）: 判定（はんてい）の根拠（こんきょ）になる生（なま）データ  ========== -->
+  <details>
+    <summary>3. Evidence</summary>
+    <pre>{{EVIDENCE}}</pre>
+  </details>
+
+  <footer>ChouAP.Cloud &bull; Designed by Albert.Chou</footer>
+</div>
+
+<script>
+/* ==========  チャンネル名（めい）  ========== */
+const CHANNELS = {
+  tech: ["Albert Biahal", "@AlbertBiahal", "Albert 的技術與自動化實戰基地"],
+  music: ["ChouAP Tunes", "@ChouAPTunes", "把工程師的真實日常與產業技術，用 AI 輔助、不同曲風，唱成一首首歌"],
+  life: ["南得呦", "@NanDeYou", "因果人生，一則故事、一首歌"]
+};
+const byId = id => document.getElementById(id);
+const channel = CHANNELS[document.documentElement.dataset.channel] || CHANNELS.tech;
+["ch-name", "ch-handle", "ch-tag"].forEach((id, i) => byId(id).textContent = channel[i]);
+
+/* ==========  件数と総合判定（行から数（かぞ）えるので、集計とログが食（く）い違（ちが）わない）  ========== */
+const LEVELS = ["PASS", "INFO", "WARN", "ERROR", "FAIL", "CRIT"];
+const count = Object.fromEntries(LEVELS.map(l => [l, document.querySelectorAll(".log .lv." + l).length]));
+const total = LEVELS.reduce((n, l) => n + count[l], 0);
+byId("tiles").innerHTML = LEVELS.map(l => `<div class="tile"><span>${l}</span><strong>${count[l]}</strong></div>`).join("");
+/* PASS が 0 件なら合格（ごうかく）とは言（い）わない */
+byId("verdict").textContent =
+  count.CRIT || count.FAIL ? "FAIL" :
+  count.ERROR || count.WARN ? "REVIEW" :
+  count.PASS ? "PASS" : total ? "NO RESULT" : "NO DATA";
+
+/* ==========  問題（もんだい）のある章は自動で開く  ========== */
+const sections = [...document.querySelectorAll("details")];
+sections.forEach(d => { if (d.querySelector(".log .FAIL, .log .CRIT, .log .ERROR")) d.open = true; });
+document.querySelectorAll("button[data-open]").forEach(b =>
+  b.addEventListener("click", () => sections.forEach(d => d.open = b.dataset.open === "1")));
+</script>
+</body>
+</html>

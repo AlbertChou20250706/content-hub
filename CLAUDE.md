@@ -115,6 +115,7 @@ Albert.Chou
 - **六級 Log 色（INFO／PASS／WARN／FAIL／CRIT／ERROR）維持原樣**，只換頁面的地色、框線與強調色。
 - 色票是從頻道頁截圖實測的；橫幅、頭像圖片本身不放進 repo（只留色票與規則）。
 - 新增任何 Email、HTML 報告、Log 頁面，先套用上面的規則，不要另外發明配色。
+- **工具／腳本的 HTML 報告與 Log，從 `_templates/html_report_template.html` 起手**（2026-12-23）：單一檔案、離線可開，已含 logo、三個頻道的樣式（改 `data-channel`）、可收合章節與六級 Log；件數與總判定由 Log 列自動計算。SIT 與一般工具用技術頻道樣式（`tech`）。
 - **實作**：私有 repo `yt-auto-publish` 的 `scripts/brand_email.py`（色票、橫幅、頭像、頁面外框、表格、數字方塊、HTML 無害化）與 `yt-daily-report` 的 `src/brand_email.py` 是**內容相同的兩份拷貝**（南得呦的 `life` 主題除外：南得呦的報告目前只在 `yt-auto-publish` 產生，`life` 只在那一份，等 `yt-daily-report` 也要出南得呦的報告時再同步）；`chouap-tunes` 的三個 HTML 報告在各自的 CSS 裡用音樂頻道的色（`prepare_release.py` 的報告在 `--channel nandeyou` 時改用南得呦的色）。只寫名稱與路徑，不放連結（見上方「不要在公開紀錄裡放指向 Private repo 的超連結」）。
 
 ## 開發模式提醒
