@@ -2,411 +2,6 @@
  "_comment": "collect.py 每天 append 一筆，保留最近 sources.json 設定的 window_days 天，超過自動丟棄最舊的。rank.py 讀這份檔案做跨日加權排名，不是人工維護。",
  "snapshots": [
   {
-   "date": "2026-12-18",
-   "items": [
-    {
-     "source": "hackernews",
-     "id": "hn_50940325",
-     "title": "Mistral 5 Nano and Flash",
-     "url": "https://mistral.ai/news/mistral-5/",
-     "raw_score": 1614,
-     "extra": {
-      "comments": 379
-     },
-     "score": 100.0
-    },
-    {
-     "source": "hackernews",
-     "id": "hn_50951237",
-     "title": "Long Live Anna's Archive",
-     "url": "https://murugappan.com/long-live-annas-archive/",
-     "raw_score": 954,
-     "extra": {
-      "comments": 257
-     },
-     "score": 45.72
-    },
-    {
-     "source": "hackernews",
-     "id": "hn_50947153",
-     "title": "The Hacker News community in your city",
-     "url": "https://meet.hn",
-     "raw_score": 744,
-     "extra": {
-      "comments": 259
-     },
-     "score": 28.45
-    },
-    {
-     "source": "hackernews",
-     "id": "hn_50947421",
-     "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-     "url": "https://github.com/jonathanmuller/NoModem",
-     "raw_score": 580,
-     "extra": {
-      "comments": 156
-     },
-     "score": 14.97
-    },
-    {
-     "source": "hackernews",
-     "id": "hn_50942178",
-     "title": "Magnolia, a free post-quantum CA operated in Europe",
-     "url": "https://blog.magnolia-ca.eu/hello/",
-     "raw_score": 489,
-     "extra": {
-      "comments": 73
-     },
-     "score": 7.48
-    },
-    {
-     "source": "hackernews",
-     "id": "hn_50931799",
-     "title": "Gmail \"Send as\" for third-party accounts is staying",
-     "url": "https://support.google.com/mail/answer/17101213?hl=en",
-     "raw_score": 460,
-     "extra": {
-      "comments": 183
-     },
-     "score": 5.1
-    },
-    {
-     "source": "hackernews",
-     "id": "hn_50942394",
-     "title": "Keycloak authentication bypass/account takeover vulnerability",
-     "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-     "raw_score": 452,
-     "extra": {
-      "comments": 144
-     },
-     "score": 4.44
-    },
-    {
-     "source": "hackernews",
-     "id": "hn_50950000",
-     "title": "IP address retention by ISPs approved in Germany",
-     "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
-     "raw_score": 398,
-     "extra": {
-      "comments": 313
-     },
-     "score": 0.0
-    },
-    {
-     "source": "github_trending",
-     "id": "gh_anthropics/rattle",
-     "title": "anthropics/rattle",
-     "url": "https://github.com/anthropics/rattle",
-     "raw_score": 4025,
-     "extra": {
-      "description": "",
-      "language": "Rust"
-     },
-     "score": 100.0
-    },
-    {
-     "source": "github_trending",
-     "id": "gh_SirilLM/siri-llm",
-     "title": "SirilLM/siri-llm",
-     "url": "https://github.com/SirilLM/siri-llm",
-     "raw_score": 2008,
-     "extra": {
-      "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
-      "language": "JavaScript"
-     },
-     "score": 36.57
-    },
-    {
-     "source": "github_trending",
-     "id": "gh_jonathanmuller/NoModem",
-     "title": "jonathanmuller/NoModem",
-     "url": "https://github.com/jonathanmuller/NoModem",
-     "raw_score": 1707,
-     "extra": {
-      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
-      "language": "C"
-     },
-     "score": 27.11
-    },
-    {
-     "source": "github_trending",
-     "id": "gh_51bodila/101-percent-of-astra-6.3",
-     "title": "51bodila/101-percent-of-astra-6.3",
-     "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
-     "raw_score": 928,
-     "extra": {
-      "description": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
-      "language": "PowerShell"
-     },
-     "score": 2.61
-    },
-    {
-     "source": "github_trending",
-     "id": "gh_yushu-ing/MacOverseas",
-     "title": "yushu-ing/MacOverseas",
-     "url": "https://github.com/yushu-ing/MacOverseas",
-     "raw_score": 865,
-     "extra": {
-      "description": "【Mac外区伴侣 / MacOverseas】原生 macOS 跨区 Apple 生态体检与解锁启动台（Liquid Glass · 简体中文 / 日本語）",
-      "language": "Swift"
-     },
-     "score": 0.63
-    },
-    {
-     "source": "github_trending",
-     "id": "gh_xzx34/PaperDraw",
-     "title": "xzx34/PaperDraw",
-     "url": "https://github.com/xzx34/PaperDraw",
-     "raw_score": 854,
-     "extra": {
-      "description": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
-      "language": "Python"
-     },
-     "score": 0.28
-    },
-    {
-     "source": "github_trending",
-     "id": "gh_stefaniaeth2/uncensored-ai-photo-video-generator",
-     "title": "stefaniaeth2/uncensored-ai-photo-video-generator",
-     "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
-     "raw_score": 850,
-     "extra": {
-      "description": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompanionsdesk.com",
-      "language": ""
-     },
-     "score": 0.16
-    },
-    {
-     "source": "github_trending",
-     "id": "gh_TiElixir/blender-anything",
-     "title": "TiElixir/blender-anything",
-     "url": "https://github.com/TiElixir/blender-anything",
-     "raw_score": 845,
-     "extra": {
-      "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
-      "language": "Python"
-     },
-     "score": 0.0
-    },
-    {
-     "source": "rss:eetimes",
-     "id": "rss_eetimes_7863803717060875271",
-     "title": "The Hidden Cost of Idle Qubits",
-     "url": "https://www.eetimes.com/the-hidden-cost-of-idle-qubits/",
-     "raw_score": 6,
-     "extra": {
-      "feed_label": "EE Times（半導體／電子產業）",
-      "category_hint": "科技業觀察（半導體供應鏈）"
-     },
-     "score": 100.0
-    },
-    {
-     "source": "rss:eetimes",
-     "id": "rss_eetimes_2972940516573976178",
-     "title": "IBM, IonQ Make the Case for Enterprise Quantum Computing",
-     "url": "https://www.eetimes.com/ibm-ionq-make-the-case-for-enterprise-quantum-computing/",
-     "raw_score": 5,
-     "extra": {
-      "feed_label": "EE Times（半導體／電子產業）",
-      "category_hint": "科技業觀察（半導體供應鏈）"
-     },
-     "score": 80.0
-    },
-    {
-     "source": "rss:eetimes",
-     "id": "rss_eetimes_2000989074408263072",
-     "title": "STMicro Hopes Its Manufacturing Expertise Will Unlock Optical Connectivity for AI",
-     "url": "https://www.eetimes.com/stmicro-hopes-its-manufacturing-expertise-will-unlock-optical-connectivity-for-ai/",
-     "raw_score": 4,
-     "extra": {
-      "feed_label": "EE Times（半導體／電子產業）",
-      "category_hint": "科技業觀察（半導體供應鏈）"
-     },
-     "score": 60.0
-    },
-    {
-     "source": "rss:eetimes",
-     "id": "rss_eetimes_4859930762842430305",
-     "title": "Nordic Plugs Into Edge AI’s Silent Revolution",
-     "url": "https://www.eetimes.com/nordic-plugs-into-edge-ai-silent-revolution/",
-     "raw_score": 3,
-     "extra": {
-      "feed_label": "EE Times（半導體／電子產業）",
-      "category_hint": "科技業觀察（半導體供應鏈）"
-     },
-     "score": 40.0
-    },
-    {
-     "source": "rss:eetimes",
-     "id": "rss_eetimes_7567833072039087776",
-     "title": "De-Risk Electronics Design with Material Characterization",
-     "url": "https://www.eetimes.com/de-risk-electronics-design-with-material-characterization/",
-     "raw_score": 2,
-     "extra": {
-      "feed_label": "EE Times（半導體／電子產業）",
-      "category_hint": "科技業觀察（半導體供應鏈）"
-     },
-     "score": 20.0
-    },
-    {
-     "source": "rss:eetimes",
-     "id": "rss_eetimes_3999986865710526025",
-     "title": "Trust Makes AI Acceleration Possible in Semiconductor Engineering",
-     "url": "https://www.eetimes.com/trust-makes-ai-acceleration-possible-in-semiconductor-engineering/",
-     "raw_score": 1,
-     "extra": {
-      "feed_label": "EE Times（半導體／電子產業）",
-      "category_hint": "科技業觀察（半導體供應鏈）"
-     },
-     "score": 0.0
-    },
-    {
-     "source": "rss:google_news_tech_stocks",
-     "id": "rss_google_news_tech_stocks_6251133621337434056",
-     "title": "Micron Technology, Inc. (MU) Stock Price, News, Quote & History - Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ucXRlT013TUFhTmhNV2ljVVFmanZhOXRUWDFQaXpWdGxxV2cyVzVXcDE3Q2o1a3Z1ZEl5dWk4RE93WUtnc3BMYkR2VQ?oc=5",
-     "raw_score": 6,
-     "extra": {
-      "feed_label": "Google News 搜尋：科技股市場（股市與投資，美國版）",
-      "category_hint": "股市與投資"
-     },
-     "score": 100.0
-    },
-    {
-     "source": "rss:google_news_tech_stocks",
-     "id": "rss_google_news_tech_stocks_6767599396426385094",
-     "title": "European Stock Markets Mixed With Techs Falling After Micron Earnings -- Market Talk - Moomoo",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdC0xXzMzb19NVklrLVIxbW9GNHU1aWxLNkVUSXVxaWxLQTFYR3dEY1NYTFY4NnNPdm1SU0VPbzZXWE5QSU5WRmxqZWxMNVVtRmljX21iUnVEZDBrLU93VlZaelVJNU9qZkRBa1lDaHBxbXVPQnhQRFA2MFlsWmdXVWFBS0NlV0gxdFBFNzlCcUpxazVnTXo1NG1EZm4wRmZ4TkRUclFJMVBJX3hkem9kalJLWQ?oc=5",
-     "raw_score": 5,
-     "extra": {
-      "feed_label": "Google News 搜尋：科技股市場（股市與投資，美國版）",
-      "category_hint": "股市與投資"
-     },
-     "score": 80.0
-    },
-    {
-     "source": "rss:google_news_tech_stocks",
-     "id": "rss_google_news_tech_stocks_1986118988743100978",
-     "title": "Wall Street rallies to its best day in weeks as AI chip stocks lead the way - AP News",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcnFQbF9pQzNhNENKdDI1SGpZWUxnWVZzdkpYaWhuLU43dUY5SVNyX0ZlZS15UW5CTUg0aXFRam90bEJCOUZROGNqX3dlSFc4NGlHMnpCMEM0eEFRVThBc3dLYld3RHBjY3pQSWpZazhBVGhFeVphTVRHUFpISVRxV04xOG5IQW9QM1dvYklZZjVGXzQ?oc=5",
-     "raw_score": 4,
-     "extra": {
-      "feed_label": "Google News 搜尋：科技股市場（股市與投資，美國版）",
-      "category_hint": "股市與投資"
-     },
-     "score": 60.0
-    },
-    {
-     "source": "rss:google_news_tech_stocks",
-     "id": "rss_google_news_tech_stocks_5471377848167600396",
-     "title": "Micron earnings test tech-fueled stock market rally - CNBC",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9QOG5NVkhmbFdDd3NwejZaSzhZQTBpOWs5NFhVd3RXZjF3V3BpU1o2ODR3WU9MSTFtVFpGMjhrcVBvSGxxZ0h0X0FWSlV3UFZXMFRJWk1UN21nVUZhcnBJTWdNeGRydHJNWWRYZkYzM1ptME83YXNoekRn0gF_QVVfeXFMTWltcENLWndYWkU3dks3b3BSbHRuaXp4YTllWk94ZWJuZEpRZG51NEtEeE5Icm9lU0NFdS1peXZ1UllZOW1aRG1JeWQ2ZzZzY2pENm11WnE5dkw5TVNPa29waXNINFJZQjZTeGdnWXZlZEhOOU43bmlBaTNUaDhRVQ?oc=5",
-     "raw_score": 3,
-     "extra": {
-      "feed_label": "Google News 搜尋：科技股市場（股市與投資，美國版）",
-      "category_hint": "股市與投資"
-     },
-     "score": 40.0
-    },
-    {
-     "source": "rss:google_news_tech_stocks",
-     "id": "rss_google_news_tech_stocks_3628728971646499782",
-     "title": "Wall St Week Ahead: Investors seek balm in tech earnings after bruising week - Reuters",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWE9yZUZMTXhTYVVnY2lrZ01lNlNGY2RmeXpKWm15aFE1TEdaT0dPLVdfTzRKQlJOTE5OTTV5dVlFRGRuNmRPTGg4SlVUcVUxYjc0Uk5OYUpzZUE2Um1NcjZWZDVxYV9RR01OWDBWY3RzeTZfLVhxeWg4dHYxWTFlcmZOa2djUnFyZUs5S3hsWEQ5WS1WWHN6YUoycm9jNDFmd3pseDV6VEVaRDFlOEFJelhWZ1g?oc=5",
-     "raw_score": 2,
-     "extra": {
-      "feed_label": "Google News 搜尋：科技股市場（股市與投資，美國版）",
-      "category_hint": "股市與投資"
-     },
-     "score": 20.0
-    },
-    {
-     "source": "rss:google_news_tech_stocks",
-     "id": "rss_google_news_tech_stocks_4561240062909198799",
-     "title": "This Is the Biggest Lesson for Investors After a Month of Tech Stock Volatility - The Motley Fool",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOGFOenRPSDhhNVlsTGtvQlhhcmprQjRGN29SQU85YXJkYXBydDBTVHRXa2dNS2RSYXlRN1YtelctY29ScTlMRG9Uclp0VTMxZ0pUWVdrQ2N5MXVHX1BGbjNTZmd1U210aTZhbVJYX1NOdHhFYkxVRl9tNVpxOURONUctVENRUGttcDVYcms3Ul81akdIVGNoLV8waGRSMThsd1l4QjJGa3Y5Rm1ObDJqUUV4SXI2cFZCUVFWMUlxVQ?oc=5",
-     "raw_score": 1,
-     "extra": {
-      "feed_label": "Google News 搜尋：科技股市場（股市與投資，美國版）",
-      "category_hint": "股市與投資"
-     },
-     "score": 0.0
-    },
-    {
-     "source": "rss:google_news_taiwan_semicon_stocks",
-     "id": "rss_google_news_taiwan_semicon_stocks_7309704562453516777",
-     "title": "台股反彈全吐回　分析師點名3變數：空頭大屠殺剛開始 - 三立新聞",
-     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9ZdGhXYmFnOXhEbUk2SWo3MUpBaGYxaE52VklVX0ZmbXdkNDlnNmM1dm5Gc0ktVURZak9qb0YwVkY5YzhxT0VKbNIBTEFVX3lxTFB3VjVvOS1RcERGYnZIQVVXRDBYeE9tczNpaDhWcHlvdGFnREFtMmNnNU9iVjB6ZEt1V0tYZXkwQ0tDR1dDOTFzQUdCcDE?oc=5",
-     "raw_score": 6,
-     "extra": {
-      "feed_label": "Google News 搜尋：半導體供應鏈／台股（台灣視角）",
-      "category_hint": "科技業觀察（半導體供應鏈）／股市與投資，台灣視角"
-     },
-     "score": 100.0
-    },
-    {
-     "source": "rss:google_news_taiwan_semicon_stocks",
-     "id": "rss_google_news_taiwan_semicon_stocks_5647850082789373488",
-     "title": "大摩：全球 AI 半導體需求成長快速 看好台積電、聯發科等23檔台股 - 經濟日報",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TQ3QzRFQ2VWR1OFE3V1EyNXdKUlZYT1RkY2ZobmdLX01uMmlabG9GSzZYYTdQMC1IanhoZWw3aVNoMDVtUy12Z1E0ZGkzRHA3WTFQZmdKcDFHUdIBX0FVX3lxTFBhY1pmTC1Ib2hrYWRaWjJvcTBYcHFoM1lYdTEwbVlUX29JYkt6TFNXT2FWZmgzLTdPU3doSUJlSGk0U1ktdjdyRjdyQ2lRX19RLWtRY0FIMzVjTEo4X0pj?oc=5",
-     "raw_score": 5,
-     "extra": {
-      "feed_label": "Google News 搜尋：半導體供應鏈／台股（台灣視角）",
-      "category_hint": "科技業觀察（半導體供應鏈）／股市與投資，台灣視角"
-     },
-     "score": 80.0
-    },
-    {
-     "source": "rss:google_news_taiwan_semicon_stocks",
-     "id": "rss_google_news_taiwan_semicon_stocks_7089476966313818611",
-     "title": "投信：AI題材點燃買盤 這6檔半導體ETF股價翻紅 - 自由財經",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKY3NKb1M4VVdBbXdaaEVhN0ZuSjhnaVF4VUNJcFdXbTU0dGpvTlcwcEI1eGVISUJQZ1l1ckVLdm9neV83TWpvTEE5NE5BSElnanczNkhPRkxBSVRtUDNZ0gFkQVVfeXFMTmdISXd1QXNCeTZFazhsa3dSU0UtRFNKNzFBY0oyQnFmdTVYTG5RU1QwVlJjVkVLc2JxdV9MTHNHLXZfRDhFZFVzaXJ2aGg2X243WnJfZ2V0WU9VOHROZjVpeTRVbA?oc=5",
-     "raw_score": 4,
-     "extra": {
-      "feed_label": "Google News 搜尋：半導體供應鏈／台股（台灣視角）",
-      "category_hint": "科技業觀察（半導體供應鏈）／股市與投資，台灣視角"
-     },
-     "score": 60.0
-    },
-    {
-     "source": "rss:google_news_taiwan_semicon_stocks",
-     "id": "rss_google_news_taiwan_semicon_stocks_435593873828256637",
-     "title": "高盛首度納入15家台灣半導體股！點名6檔買進、世芯目標價5774元上漲空間37% - 鉅亨網",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxak5LVmtQSmVwQVlNZ3BIMkpCZFN2cDVCb0FKUFpYa19lV2ZwbkVLc3RhX2Z6LVBoSks5U0NSTlc3NmtXTTdfWjZfLVZCVm8?oc=5",
-     "raw_score": 3,
-     "extra": {
-      "feed_label": "Google News 搜尋：半導體供應鏈／台股（台灣視角）",
-      "category_hint": "科技業觀察（半導體供應鏈）／股市與投資，台灣視角"
-     },
-     "score": 40.0
-    },
-    {
-     "source": "rss:google_news_taiwan_semicon_stocks",
-     "id": "rss_google_news_taiwan_semicon_stocks_4341131533116382762",
-     "title": "【即時新聞】台積電ADR重挫4.73%衝擊台股，美股急殺牽動半導體供應鏈 - CMoney投資網誌",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVzJrWDFGckZPSWVwQ3QyQWJWRTRmd0pUeWRHalVORzVGSF9EZUVhTXdibEJBbmhKcGkyLVMyVzRxU1c2VS1jZzEySGVjZ2txeExSN2R0SENidG5fa1MwWVpEalhINnBlYWh5amNSVzZqWmJWVUtyRmVGMGxoYzFFd05rOWdodVducWtyOGYxSlE?oc=5",
-     "raw_score": 2,
-     "extra": {
-      "feed_label": "Google News 搜尋：半導體供應鏈／台股（台灣視角）",
-      "category_hint": "科技業觀察（半導體供應鏈）／股市與投資，台灣視角"
-     },
-     "score": 20.0
-    },
-    {
-     "source": "rss:google_news_taiwan_semicon_stocks",
-     "id": "rss_google_news_taiwan_semicon_stocks_7666660493507796507",
-     "title": "台股千點強力反彈！法人看2027為何盯緊AI代理與金融股？ - 旺得富理財網",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1IRHo2c3lSNDdVRnBVLVhSU051NXBXRzhrdVZaSWhkOXljQk9ETVJzYXplZGZ5XzZkdHp0R2k4QlVZWVVvWEhqUzc0Sm9lNml4RGE1dnhxWVpZWjdwdW03Vm44cGJfY0lyd1E?oc=5",
-     "raw_score": 1,
-     "extra": {
-      "feed_label": "Google News 搜尋：半導體供應鏈／台股（台灣視角）",
-      "category_hint": "科技業觀察（半導體供應鏈）／股市與投資，台灣視角"
-     },
-     "score": 0.0
-    }
-   ]
-  },
-  {
    "date": "2026-12-19",
    "items": [
     {
@@ -2831,6 +2426,267 @@
      "extra": {
       "feed_label": "Google News 搜尋：半導體供應鏈／台股（台灣視角）",
       "category_hint": "科技業觀察（半導體供應鏈）／股市與投資，台灣視角"
+     },
+     "score": 0.0
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "items": [
+    {
+     "source": "hackernews",
+     "id": "hn_51027595",
+     "title": "Open-source AI backers are organizing for a Washington fight",
+     "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+     "raw_score": 1879,
+     "extra": {
+      "comments": 664
+     },
+     "score": 100.0
+    },
+    {
+     "source": "hackernews",
+     "id": "hn_51046440",
+     "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+     "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+     "raw_score": 1354,
+     "extra": {
+      "comments": 419
+     },
+     "score": 68.49
+    },
+    {
+     "source": "hackernews",
+     "id": "hn_51048937",
+     "title": "Opus disagreed with my decisions changed my project and lied about it",
+     "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+     "raw_score": 747,
+     "extra": {
+      "comments": 320
+     },
+     "score": 32.05
+    },
+    {
+     "source": "hackernews",
+     "id": "hn_51049398",
+     "title": "The Grug Brained Developer (2022)",
+     "url": "https://grugbrain.dev/",
+     "raw_score": 486,
+     "extra": {
+      "comments": 169
+     },
+     "score": 16.39
+    },
+    {
+     "source": "hackernews",
+     "id": "hn_51050196",
+     "title": "Found a backdoor on my NixOS laptop",
+     "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+     "raw_score": 417,
+     "extra": {
+      "comments": 296
+     },
+     "score": 12.24
+    },
+    {
+     "source": "hackernews",
+     "id": "hn_51045657",
+     "title": "Anacron was backdoored, what now",
+     "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+     "raw_score": 233,
+     "extra": {
+      "comments": 147
+     },
+     "score": 1.2
+    },
+    {
+     "source": "hackernews",
+     "id": "hn_51049880",
+     "title": "Coinbase Hack – $80M+ Stolen",
+     "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
+     "raw_score": 227,
+     "extra": {
+      "comments": 59
+     },
+     "score": 0.84
+    },
+    {
+     "source": "hackernews",
+     "id": "hn_51052051",
+     "title": "Freenet 1.0: Freenet is a decentralized replacement for the World Wide Web",
+     "url": "https://freenet.org/about/news/freenet-1-0/",
+     "raw_score": 213,
+     "extra": {
+      "comments": 62
+     },
+     "score": 0.0
+    },
+    {
+     "source": "github_trending",
+     "id": "gh_yetone/alma",
+     "title": "yetone/alma",
+     "url": "https://github.com/yetone/alma",
+     "raw_score": 4695,
+     "extra": {
+      "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "language": "Go"
+     },
+     "score": 100.0
+    },
+    {
+     "source": "github_trending",
+     "id": "gh_cvhris144/uncensored-ai-photo-video-generators",
+     "title": "cvhris144/uncensored-ai-photo-video-generators",
+     "url": "https://github.com/cvhris144/uncensored-ai-photo-video-generators",
+     "raw_score": 2525,
+     "extra": {
+      "description": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com",
+      "language": ""
+     },
+     "score": 46.67
+    },
+    {
+     "source": "github_trending",
+     "id": "gh_fursonek/smooth",
+     "title": "fursonek/smooth",
+     "url": "https://github.com/fursonek/smooth",
+     "raw_score": 2025,
+     "extra": {
+      "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "language": "Rust"
+     },
+     "score": 34.38
+    },
+    {
+     "source": "github_trending",
+     "id": "gh_adaptyteam/paywall-expert",
+     "title": "adaptyteam/paywall-expert",
+     "url": "https://github.com/adaptyteam/paywall-expert",
+     "raw_score": 1195,
+     "extra": {
+      "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+      "language": "Python"
+     },
+     "score": 13.98
+    },
+    {
+     "source": "github_trending",
+     "id": "gh_Symbolia-Assurance/hybrid-cls-v2",
+     "title": "Symbolia-Assurance/hybrid-cls-v2",
+     "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
+     "raw_score": 878,
+     "extra": {
+      "description": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
+      "language": "Python"
+     },
+     "score": 6.19
+    },
+    {
+     "source": "github_trending",
+     "id": "gh_imetn/homelab-os",
+     "title": "imetn/homelab-os",
+     "url": "https://github.com/imetn/homelab-os",
+     "raw_score": 685,
+     "extra": {
+      "description": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways",
+      "language": "Go"
+     },
+     "score": 1.45
+    },
+    {
+     "source": "github_trending",
+     "id": "gh_zeeekh35k/deepseek-pojia",
+     "title": "zeeekh35k/deepseek-pojia",
+     "url": "https://github.com/zeeekh35k/deepseek-pojia",
+     "raw_score": 662,
+     "extra": {
+      "description": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
+      "language": "Python"
+     },
+     "score": 0.88
+    },
+    {
+     "source": "github_trending",
+     "id": "gh_graphviceroymodify/Lossless-Scaling-Desktop",
+     "title": "graphviceroymodify/Lossless-Scaling-Desktop",
+     "url": "https://github.com/graphviceroymodify/Lossless-Scaling-Desktop",
+     "raw_score": 626,
+     "extra": {
+      "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+      "language": ""
+     },
+     "score": 0.0
+    },
+    {
+     "source": "rss:eetimes",
+     "id": "rss_eetimes_7e077b16ae43",
+     "title": "What Do You Want to Build This Holiday?",
+     "url": "https://www.eetimes.com/what-do-you-want-to-build-this-holiday/",
+     "raw_score": 6,
+     "extra": {
+      "feed_label": "EE Times（半導體／電子產業）",
+      "category_hint": "科技業觀察（半導體供應鏈）"
+     },
+     "score": 100.0
+    },
+    {
+     "source": "rss:eetimes",
+     "id": "rss_eetimes_d7da6be3cd6a",
+     "title": "Spain’s Tech Investment Chief Outlines a Photonics Strategy",
+     "url": "https://www.eetimes.com/spains-tech-investment-chief-outlines-a-photonics-strategy/",
+     "raw_score": 5,
+     "extra": {
+      "feed_label": "EE Times（半導體／電子產業）",
+      "category_hint": "科技業觀察（半導體供應鏈）"
+     },
+     "score": 80.0
+    },
+    {
+     "source": "rss:eetimes",
+     "id": "rss_eetimes_b6188d8a0e8d",
+     "title": "Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia",
+     "url": "https://www.eetimes.com/microchip-pic32cm-pl10-mcu-wins-two-honors-at-the-2026-ee-awards-asia/",
+     "raw_score": 4,
+     "extra": {
+      "feed_label": "EE Times（半導體／電子產業）",
+      "category_hint": "科技業觀察（半導體供應鏈）"
+     },
+     "score": 60.0
+    },
+    {
+     "source": "rss:eetimes",
+     "id": "rss_eetimes_8874a45647ae",
+     "title": "Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal",
+     "url": "https://www.eetimes.com/siemens-targets-chipmakers-homegrown-verification-burden-with-breker-deal/",
+     "raw_score": 3,
+     "extra": {
+      "feed_label": "EE Times（半導體／電子產業）",
+      "category_hint": "科技業觀察（半導體供應鏈）"
+     },
+     "score": 40.0
+    },
+    {
+     "source": "rss:eetimes",
+     "id": "rss_eetimes_dcbd15e55ed2",
+     "title": "Breaking the 2Mbps Ceiling: Bluetooth HDT & Telink TL753X Unlock Four Major Scenarios",
+     "url": "https://www.eetimes.com/breaking-the-2mbps-ceiling-bluetooth-hdt-telink-tl753x-unlock-four-major-scenarios/",
+     "raw_score": 2,
+     "extra": {
+      "feed_label": "EE Times（半導體／電子產業）",
+      "category_hint": "科技業觀察（半導體供應鏈）"
+     },
+     "score": 20.0
+    },
+    {
+     "source": "rss:eetimes",
+     "id": "rss_eetimes_851b6c3cbcd5",
+     "title": "Canada’s FABrIC Funding Pushes Projects from Prototype to Production",
+     "url": "https://www.eetimes.com/canada-fabric-funding-pushes-projects-from-prototype-to-production/",
+     "raw_score": 1,
+     "extra": {
+      "feed_label": "EE Times（半導體／電子產業）",
+      "category_hint": "科技業觀察（半導體供應鏈）"
      },
      "score": 0.0
     }
