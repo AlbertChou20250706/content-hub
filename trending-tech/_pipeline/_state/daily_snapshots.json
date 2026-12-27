@@ -2,411 +2,6 @@
  "_comment": "collect.py 每天 append 一筆，保留最近 sources.json 設定的 window_days 天，超過自動丟棄最舊的。rank.py 讀這份檔案做跨日加權排名，不是人工維護。",
  "snapshots": [
   {
-   "date": "2026-12-20",
-   "items": [
-    {
-     "source": "hackernews",
-     "id": "hn_50968353",
-     "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-     "url": "https://news.ycombinator.com/item?id=50968353",
-     "raw_score": 1748,
-     "extra": {
-      "comments": 519
-     },
-     "score": 100.0
-    },
-    {
-     "source": "hackernews",
-     "id": "hn_50976255",
-     "title": "Block Anthropic traffic from your websites",
-     "url": "https://github.com/LEXUGE/robotic",
-     "raw_score": 1141,
-     "extra": {
-      "comments": 468
-     },
-     "score": 59.99
-    },
-    {
-     "source": "hackernews",
-     "id": "hn_50978627",
-     "title": "It's already too late",
-     "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
-     "raw_score": 494,
-     "extra": {
-      "comments": 460
-     },
-     "score": 17.34
-    },
-    {
-     "source": "hackernews",
-     "id": "hn_50975635",
-     "title": "Cloudflare blocks users who try to avoid being fingerprinted",
-     "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
-     "raw_score": 458,
-     "extra": {
-      "comments": 263
-     },
-     "score": 14.96
-    },
-    {
-     "source": "hackernews",
-     "id": "hn_50974454",
-     "title": "TypeScript's new Content Mapper API is a big deal",
-     "url": "https://colinhacks.com/essays/typescript-content-mappers",
-     "raw_score": 448,
-     "extra": {
-      "comments": 115
-     },
-     "score": 14.3
-    },
-    {
-     "source": "hackernews",
-     "id": "hn_50972208",
-     "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-     "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-     "raw_score": 352,
-     "extra": {
-      "comments": 269
-     },
-     "score": 7.98
-    },
-    {
-     "source": "hackernews",
-     "id": "hn_50975131",
-     "title": "Show HN: A web browser for going down rabbit holes",
-     "url": "https://news.ycombinator.com/item?id=50975131",
-     "raw_score": 322,
-     "extra": {
-      "comments": 157
-     },
-     "score": 6.0
-    },
-    {
-     "source": "hackernews",
-     "id": "hn_50945257",
-     "title": "We Still Need to Memorise",
-     "url": "https://www.dcaulfield.com/memorisation-chatgpt",
-     "raw_score": 231,
-     "extra": {
-      "comments": 88
-     },
-     "score": 0.0
-    },
-    {
-     "source": "github_trending",
-     "id": "gh_the-shop/mitnc",
-     "title": "the-shop/mitnc",
-     "url": "https://github.com/the-shop/mitnc",
-     "raw_score": 10933,
-     "extra": {
-      "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-      "language": ""
-     },
-     "score": 100.0
-    },
-    {
-     "source": "github_trending",
-     "id": "gh_Bndrwe/bob",
-     "title": "Bndrwe/bob",
-     "url": "https://github.com/Bndrwe/bob",
-     "raw_score": 2252,
-     "extra": {
-      "description": "3D modeling, lighting and path tracing for AI agents. One 1.1 MB file, no dependencies.",
-      "language": "Python"
-     },
-     "score": 16.42
-    },
-    {
-     "source": "github_trending",
-     "id": "gh_khanhduytran0/3uFPSync",
-     "title": "khanhduytran0/3uFPSync",
-     "url": "https://github.com/khanhduytran0/3uFPSync",
-     "raw_score": 1465,
-     "extra": {
-      "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
-      "language": "Python"
-     },
-     "score": 8.84
-    },
-    {
-     "source": "github_trending",
-     "id": "gh_stefaniaeth2/uncensored-ai-photo-video-generator",
-     "title": "stefaniaeth2/uncensored-ai-photo-video-generator",
-     "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
-     "raw_score": 1445,
-     "extra": {
-      "description": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
-      "language": ""
-     },
-     "score": 8.65
-    },
-    {
-     "source": "github_trending",
-     "id": "gh_RitOnchain/opentick",
-     "title": "RitOnchain/opentick",
-     "url": "https://github.com/RitOnchain/opentick",
-     "raw_score": 921,
-     "extra": {
-      "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
-      "language": "HTML"
-     },
-     "score": 3.6
-    },
-    {
-     "source": "github_trending",
-     "id": "gh_TestingSpecialist999/Global-AI-API-Gateway-Rankings",
-     "title": "TestingSpecialist999/Global-AI-API-Gateway-Rankings",
-     "url": "https://github.com/TestingSpecialist999/Global-AI-API-Gateway-Rankings",
-     "raw_score": 816,
-     "extra": {
-      "description": "关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API 排行 · 中转站排行榜 · AI中转站排行榜 · 最好用的AI中转站 · 国内AI中转站排行榜 · 全网最全AI中转站 · AI中转站推荐 · 真实AI中转站 · AI中转站 · AI中转站攻略 · 满血AI中转站 · 国内用户使用GPT · 国内AI中转站 · OpenAI API Proxy 排行 · Claude API 中转 · Claude Code 中转 · Codex 中转 · Codex API 中转 · 国内无法支付 OpenAI API 怎么办 · 找 ChatGPT API 优惠 · GPT API 便宜用法 · 全球AI中转站排行榜 · 海外AI中转站推荐 · 国内好用的AI中转站 · ",
-      "language": ""
-     },
-     "score": 2.59
-    },
-    {
-     "source": "github_trending",
-     "id": "gh_soci-art/3uFPSync-iOS",
-     "title": "soci-art/3uFPSync-iOS",
-     "url": "https://github.com/soci-art/3uFPSync-iOS",
-     "raw_score": 603,
-     "extra": {
-      "description": "移植上游3uFPSync项目，可以在iOS上永久性安装LocalDevVPN，内置回环，安装的时候需要WIFI，连接内置回环 Ported from the upstream 3uFPSync project: permanently install LocalDevVPN on iOS with a built-in loopback; Wi-Fi is required during installation, then connect the built-in loopback.",
-      "language": "Swift"
-     },
-     "score": 0.54
-    },
-    {
-     "source": "github_trending",
-     "id": "gh_UrbanChameleon/Lossless-Scaling-2026",
-     "title": "UrbanChameleon/Lossless-Scaling-2026",
-     "url": "https://github.com/UrbanChameleon/Lossless-Scaling-2026",
-     "raw_score": 547,
-     "extra": {
-      "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
-      "language": "HTML"
-     },
-     "score": 0.0
-    },
-    {
-     "source": "rss:eetimes",
-     "id": "rss_eetimes_4612590634147977308",
-     "title": "The Post-Quantum Era Arrived Early. Is Your Silicon Ready?",
-     "url": "https://www.eetimes.com/the-post-quantum-era-arrived-early-is-your-silicon-ready/",
-     "raw_score": 6,
-     "extra": {
-      "feed_label": "EE Times（半導體／電子產業）",
-      "category_hint": "科技業觀察（半導體供應鏈）"
-     },
-     "score": 100.0
-    },
-    {
-     "source": "rss:eetimes",
-     "id": "rss_eetimes_6656288744529735412",
-     "title": "Spain Creates One Semiconductor Company Every Month",
-     "url": "https://www.eetimes.com/spain-creates-one-semiconductor-company-every-month/",
-     "raw_score": 5,
-     "extra": {
-      "feed_label": "EE Times（半導體／電子產業）",
-      "category_hint": "科技業觀察（半導體供應鏈）"
-     },
-     "score": 80.0
-    },
-    {
-     "source": "rss:eetimes",
-     "id": "rss_eetimes_7978465110884700945",
-     "title": "The Hidden Cost of Idle Qubits",
-     "url": "https://www.eetimes.com/the-hidden-cost-of-idle-qubits/",
-     "raw_score": 4,
-     "extra": {
-      "feed_label": "EE Times（半導體／電子產業）",
-      "category_hint": "科技業觀察（半導體供應鏈）"
-     },
-     "score": 60.0
-    },
-    {
-     "source": "rss:eetimes",
-     "id": "rss_eetimes_2294187987337994161",
-     "title": "IBM, IonQ Make the Case for Enterprise Quantum Computing",
-     "url": "https://www.eetimes.com/ibm-ionq-make-the-case-for-enterprise-quantum-computing/",
-     "raw_score": 3,
-     "extra": {
-      "feed_label": "EE Times（半導體／電子產業）",
-      "category_hint": "科技業觀察（半導體供應鏈）"
-     },
-     "score": 40.0
-    },
-    {
-     "source": "rss:eetimes",
-     "id": "rss_eetimes_9026602745019469300",
-     "title": "STMicro Hopes Its Manufacturing Expertise Will Unlock Optical Connectivity for AI",
-     "url": "https://www.eetimes.com/stmicro-hopes-its-manufacturing-expertise-will-unlock-optical-connectivity-for-ai/",
-     "raw_score": 2,
-     "extra": {
-      "feed_label": "EE Times（半導體／電子產業）",
-      "category_hint": "科技業觀察（半導體供應鏈）"
-     },
-     "score": 20.0
-    },
-    {
-     "source": "rss:eetimes",
-     "id": "rss_eetimes_651609163895734998",
-     "title": "Nordic Plugs Into Edge AI’s Silent Revolution",
-     "url": "https://www.eetimes.com/nordic-plugs-into-edge-ai-silent-revolution/",
-     "raw_score": 1,
-     "extra": {
-      "feed_label": "EE Times（半導體／電子產業）",
-      "category_hint": "科技業觀察（半導體供應鏈）"
-     },
-     "score": 0.0
-    },
-    {
-     "source": "rss:google_news_tech_stocks",
-     "id": "rss_google_news_tech_stocks_791151880514520364",
-     "title": "Micron earnings test tech-fueled stock market rally - CNBC",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9QOG5NVkhmbFdDd3NwejZaSzhZQTBpOWs5NFhVd3RXZjF3V3BpU1o2ODR3WU9MSTFtVFpGMjhrcVBvSGxxZ0h0X0FWSlV3UFZXMFRJWk1UN21nVUZhcnBJTWdNeGRydHJNWWRYZkYzM1ptME83YXNoekRn0gF_QVVfeXFMTWltcENLWndYWkU3dks3b3BSbHRuaXp4YTllWk94ZWJuZEpRZG51NEtEeE5Icm9lU0NFdS1peXZ1UllZOW1aRG1JeWQ2ZzZzY2pENm11WnE5dkw5TVNPa29waXNINFJZQjZTeGdnWXZlZEhOOU43bmlBaTNUaDhRVQ?oc=5",
-     "raw_score": 6,
-     "extra": {
-      "feed_label": "Google News 搜尋：科技股市場（股市與投資，美國版）",
-      "category_hint": "股市與投資"
-     },
-     "score": 100.0
-    },
-    {
-     "source": "rss:google_news_tech_stocks",
-     "id": "rss_google_news_tech_stocks_6087786485334406251",
-     "title": "META_TITLE_QUOTE - Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5",
-     "raw_score": 5,
-     "extra": {
-      "feed_label": "Google News 搜尋：科技股市場（股市與投資，美國版）",
-      "category_hint": "股市與投資"
-     },
-     "score": 80.0
-    },
-    {
-     "source": "rss:google_news_tech_stocks",
-     "id": "rss_google_news_tech_stocks_6776022563453525112",
-     "title": "Stocks fall again on Wall Street as Big Tech remains unsteady - AP News",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcUk4ZHhfOGFCcG5ncmd5Yl8wcVA3cmZoOFVfcVlGa2lVVWlfTFN5UHZ0U3NGNTVDMDJtMlpad0FfZXJ4WUVZTnQxZ3J6WWQyajc0LUY3QVhCaWVCVHlvU3VVZFl0b09UY3BRT21FV2RjTE8tdEdncFhlUmk0WHZPaVdTZndNNXd0WDR3SC01Mm9paGs?oc=5",
-     "raw_score": 4,
-     "extra": {
-      "feed_label": "Google News 搜尋：科技股市場（股市與投資，美國版）",
-      "category_hint": "股市與投資"
-     },
-     "score": 60.0
-    },
-    {
-     "source": "rss:google_news_tech_stocks",
-     "id": "rss_google_news_tech_stocks_6147622073562376920",
-     "title": "Stock Market Today, Dec. 18: Micron Stock Finds Its Footing After Post-Earnings Plunge Despite Record Results - The Motley Fool",
-     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQbjluNW5tcXV5RGZUa0lwQ0tuUVk1UlNpRUpRblM1YjNRcVNWNHFuR0VWQ3JQUFdLcFBFWjZ4WVd2cVFhbV9fX0hmLV90SGpaX1U5NzJRR2VUQ29YdmlXQ0szVnJLSlFwWjkwM0xhX3FRWmNkZkZUaHd0VGlwWktUeFBKalhsTGwwMmpJeURZWGxVYVNlNEVGZUpVTzdGYVFrdzVBeUdsN2NNT0RnTkhjN3pWYzRiSmRtemRtSVR2aXF5NWY3VVZubWthYzJVXzhVQU10QlN1ZC1nbUhaSEdyZW5KWlBSaUJ4RWJzV08wSVB1a0YyZXppUDhlcw?oc=5",
-     "raw_score": 3,
-     "extra": {
-      "feed_label": "Google News 搜尋：科技股市場（股市與投資，美國版）",
-      "category_hint": "股市與投資"
-     },
-     "score": 40.0
-    },
-    {
-     "source": "rss:google_news_tech_stocks",
-     "id": "rss_google_news_tech_stocks_7887335585946456172",
-     "title": "Asian stocks are mixed after losses in major technology stocks deepen on Wall St - Audacy",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQR2ZhZ1BKYU1SU3FQWVBvejRZdmFLZ0NpZ1A0anFnNmxnTmJUUXhFcllYc1lXT2JOXzBZbndGSXVYSVlycVZDdjJlLTJoR1FrUlJsVUlLN1FYTWdLbDFfR3o4WlFhZEs3S0NiZWE5MFZGNUtRX2tqaDl0am9YOUVXbXhLSEkzeUtPbDZwLUdxLWYxN2FFVmhLdW1POG1DbzVJV1lGVFBLR0VRdWs?oc=5",
-     "raw_score": 2,
-     "extra": {
-      "feed_label": "Google News 搜尋：科技股市場（股市與投資，美國版）",
-      "category_hint": "股市與投資"
-     },
-     "score": 20.0
-    },
-    {
-     "source": "rss:google_news_tech_stocks",
-     "id": "rss_google_news_tech_stocks_3028751760391631824",
-     "title": "European Stock Markets Mixed With Techs Falling After Micron Earnings -- Market Talk - Moomoo",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdC0xXzMzb19NVklrLVIxbW9GNHU1aWxLNkVUSXVxaWxLQTFYR3dEY1NYTFY4NnNPdm1SU0VPbzZXWE5QSU5WRmxqZWxMNVVtRmljX21iUnVEZDBrLU93VlZaelVJNU9qZkRBa1lDaHBxbXVPQnhQRFA2MFlsWmdXVWFBS0NlV0gxdFBFNzlCcUpxazVnTXo1NG1EZm4wRmZ4TkRUclFJMVBJX3hkem9kalJLWQ?oc=5",
-     "raw_score": 1,
-     "extra": {
-      "feed_label": "Google News 搜尋：科技股市場（股市與投資，美國版）",
-      "category_hint": "股市與投資"
-     },
-     "score": 0.0
-    },
-    {
-     "source": "rss:google_news_taiwan_semicon_stocks",
-     "id": "rss_google_news_taiwan_semicon_stocks_1336370373233894157",
-     "title": "台股轉向基本面檢驗勿追高！法人點出布局雙主軸 農曆年前防震盪 - Yahoo股市",
-     "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxQOENWemxGTVZxU1NPRFoyM3dHQ2dORElYMEozbW96d3V5WWRzNU1uVXVQMkl2S2NseURwRlh6NGhROVNUR2pJcU5ZaDdqQ1NlYjFTcTFMTUNRa1dzbDFGT0hSd0FkbzBMWlhrV0pEZUtUOERERGVxUzFfQlZPM19MM0dJNnZwamdxRWhCZ1RWRjRxX0x6N0xKNDNaV2xLcmEtbmQxQzFzOFdNT29JTXFXb2hSalBZU3FzRHZIYWQxTjl6R2VZaTRiY2VsYjhlWi1UMHA4RWdPZ3I0QW15Rk5Ta2dGblYzdFBqVndvblBjS0J5Q25FVXRhOHBiUTlMS0Y2ZmlLaW1URnN0LVFUMWxXeTFOYXE3eHVQMUtja3dncUNPV2tTSzQya2p3R2hlQWY0SVJwNVdvOHJlWlZmYU1pbmxlcnBjQlFVQURuVUMxaWg4NjBGLThPUWtBTkxXNE44ZzNiQndVMDJ2aEs0VlBnTnVyWFU2cmZybWpTNjFuRkZXb2RZTElkcmRLb2pOX01ra2hKTlJ2a0ZCRWpWTnJVR0lXTmtnZmpydldXa2NR?oc=5",
-     "raw_score": 6,
-     "extra": {
-      "feed_label": "Google News 搜尋：半導體供應鏈／台股（台灣視角）",
-      "category_hint": "科技業觀察（半導體供應鏈）／股市與投資，台灣視角"
-     },
-     "score": 100.0
-    },
-    {
-     "source": "rss:google_news_taiwan_semicon_stocks",
-     "id": "rss_google_news_taiwan_semicon_stocks_1966445390326340874",
-     "title": "如何掌握 2027 台灣產業趨勢？先了解基礎知識！20 大台股產業重點與產業鏈簡介一文看懂｜股市話題 - 永豐金證券",
-     "url": "https://news.google.com/rss/articles/CBMi1ARBVV95cUxNRFdISnNBbkVPaXBZRERfWFBjN0xUNnlfNUxpYVpNMlVDU3JveEJlS2hwbDZxbGtqc2VyM19BaWVOVEZDd2xubkk5N3pGX2hoT3hxQ1Q1S0FxNXJuZ2dCU1JaQmREUk1nR3UwTC1heS1XMExURE5uNFZwUXhiYlhfbDRudmJxakIxX212OUlQQjhScGRsQWNybmlsYmR2cl9idFdWNFgxbUQ1ZElSNVRoWVZiMjlDUEpDZklDQzRxenVFTl9UcklTTHVGVHdHbWYwZmVYSkI2akgyVGhBYmRtTUxPMzRmTEFBUkw0NmRJSzdjNlJDOWRva1EwQi1ZcnhYeVFTbjBPWEJKMjhZYU1EVXNycW9pNEwyNXhtbmFmN3BORVBXcEpucy0yZVd4TlJfLUVyUW5PSFdEU1ZxVHBtX2NubmVwMjliQVRSMHF0NFYxNTFpaGJiQUdLTXpSMlNzLUVIZXpmTUdDT3Vmdkk0QXg5dDhDdHVfVm1yZXZ6NnZzaGhHN1lOeFZ6RU5pdktMT1VZRkt1VDN5Nlpza0Vwd2ZpZk5PUXVLMkV1NVN2UEk0NlhvOUVLNDdPRTBpZmp1LXZyWi11dnRBR2k0S2JjWHQ4Z3RINFdEN1NOMWlTUEQ4TURtT19pLW9nTGZxMGxFd3h5dlBkUjFZNW5BTjdKeVFRVmlOR0xRakpjWldhU2tPNVVwT09INFl4eG1vRHp1TXEwbW9oXzFfdVJGNFRGYWNnVXUySl9LalM4N0xGZC1nOUY0ZTMxbEpDcUY2ZDJFT3Joag?oc=5",
-     "raw_score": 5,
-     "extra": {
-      "feed_label": "Google News 搜尋：半導體供應鏈／台股（台灣視角）",
-      "category_hint": "科技業觀察（半導體供應鏈）／股市與投資，台灣視角"
-     },
-     "score": 80.0
-    },
-    {
-     "source": "rss:google_news_taiwan_semicon_stocks",
-     "id": "rss_google_news_taiwan_semicon_stocks_309467374854465666",
-     "title": "台股轉向基本面檢驗切忌追高 法人：鎖定一線科技股 農曆年前防震盪 - TradingView",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5tOG0xc29zbFRmQnQzSU56UDlDb09mLW15bWxEZENTR3hMbnlrQkI2bG11OVBPcXE0cmktdFlZM0FnU2FncGx5V3FvcHVlM0FxcW9TUTU3NldwRGFIaWxZLVpHZGI?oc=5",
-     "raw_score": 4,
-     "extra": {
-      "feed_label": "Google News 搜尋：半導體供應鏈／台股（台灣視角）",
-      "category_hint": "科技業觀察（半導體供應鏈）／股市與投資，台灣視角"
-     },
-     "score": 60.0
-    },
-    {
-     "source": "rss:google_news_taiwan_semicon_stocks",
-     "id": "rss_google_news_taiwan_semicon_stocks_2513343833703416420",
-     "title": "整理包／台積電供應鏈全解析！護國神山受惠股...先進製程 CoWoS、CoPoS 十大產業鏈一次看 - 經濟日報",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ZLVp5RjlPenFrcTRSSnFmem04R1h0SVZPSzhaVjdZVkJ1UG5WMWl5Tm5Gc2J6Wjlia0g0R3NQa2JkekdsUnRudWNwQWtHcGRpaDNleE5iNEJNc3o4?oc=5",
-     "raw_score": 3,
-     "extra": {
-      "feed_label": "Google News 搜尋：半導體供應鏈／台股（台灣視角）",
-      "category_hint": "科技業觀察（半導體供應鏈）／股市與投資，台灣視角"
-     },
-     "score": 40.0
-    },
-    {
-     "source": "rss:google_news_taiwan_semicon_stocks",
-     "id": "rss_google_news_taiwan_semicon_stocks_8989479290114727722",
-     "title": "台股短線不排除反彈 但能否延續3大關鍵 | NOWNEWS今日新聞 - LINE TODAY",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CYS1fU3I4YzU3MTFDMGdqU0c0TG4zU1VsaS0yOW5ndXRLb2FNWm05RklJdWVNV3pzclJjMFVTMjc1WWp3X3U0Rkx0LTBhb3pKLThpRmZn?oc=5",
-     "raw_score": 2,
-     "extra": {
-      "feed_label": "Google News 搜尋：半導體供應鏈／台股（台灣視角）",
-      "category_hint": "科技業觀察（半導體供應鏈）／股市與投資，台灣視角"
-     },
-     "score": 20.0
-    },
-    {
-     "source": "rss:google_news_taiwan_semicon_stocks",
-     "id": "rss_google_news_taiwan_semicon_stocks_3535140832156248024",
-     "title": "【即時新聞】台積電ADR重挫4.73%衝擊台股，美股急殺牽動半導體供應鏈 - CMoney投資網誌",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVzJrWDFGckZPSWVwQ3QyQWJWRTRmd0pUeWRHalVORzVGSF9EZUVhTXdibEJBbmhKcGkyLVMyVzRxU1c2VS1jZzEySGVjZ2txeExSN2R0SENidG5fa1MwWVpEalhINnBlYWh5amNSVzZqWmJWVUtyRmVGMGxoYzFFd05rOWdodVducWtyOGYxSlE?oc=5",
-     "raw_score": 1,
-     "extra": {
-      "feed_label": "Google News 搜尋：半導體供應鏈／台股（台灣視角）",
-      "category_hint": "科技業觀察（半導體供應鏈）／股市與投資，台灣視角"
-     },
-     "score": 0.0
-    }
-   ]
-  },
-  {
    "date": "2026-12-21",
    "items": [
     {
@@ -2683,6 +2278,411 @@
      "id": "rss_google_news_taiwan_semicon_stocks_5716a014981c",
      "title": "台股下周慘了？川普簽發「晶片管制」聖誕禮包內行看封關行情：供應鏈緊盯「這反應」 | 李瑋萱 | 新聞 - 風傳媒",
      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1kNnY1TlNzMm05X0NaLV83Wkxqam5oYU13Mkxqdlh3WjVxMkIyLWdtUlQzSktzbVFCOGlaOWdRdC1zVVNFSEd4Y25iY3F2QQ?oc=5",
+     "raw_score": 1,
+     "extra": {
+      "feed_label": "Google News 搜尋：半導體供應鏈／台股（台灣視角）",
+      "category_hint": "科技業觀察（半導體供應鏈）／股市與投資，台灣視角"
+     },
+     "score": 0.0
+    }
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "items": [
+    {
+     "source": "hackernews",
+     "id": "hn_51065904",
+     "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+     "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+     "raw_score": 516,
+     "extra": {
+      "comments": 41
+     },
+     "score": 100.0
+    },
+    {
+     "source": "hackernews",
+     "id": "hn_51072633",
+     "title": "New Collision Attacks on SHA-512",
+     "url": "https://eprint.iacr.org/2026/3595",
+     "raw_score": 421,
+     "extra": {
+      "comments": 140
+     },
+     "score": 66.07
+    },
+    {
+     "source": "hackernews",
+     "id": "hn_51072023",
+     "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+     "url": "https://www.nippon.com/en/articles/-/58275",
+     "raw_score": 415,
+     "extra": {
+      "comments": 225
+     },
+     "score": 63.93
+    },
+    {
+     "source": "hackernews",
+     "id": "hn_51055663",
+     "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+     "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+     "raw_score": 363,
+     "extra": {
+      "comments": 84
+     },
+     "score": 45.36
+    },
+    {
+     "source": "hackernews",
+     "id": "hn_51072336",
+     "title": "Asahi Linux Progress Linux 7.4",
+     "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+     "raw_score": 354,
+     "extra": {
+      "comments": 142
+     },
+     "score": 42.14
+    },
+    {
+     "source": "hackernews",
+     "id": "hn_51074546",
+     "title": "Pulling Up the Ladder, Locking Down the Future",
+     "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+     "raw_score": 270,
+     "extra": {
+      "comments": 117
+     },
+     "score": 12.14
+    },
+    {
+     "source": "hackernews",
+     "id": "hn_51035710",
+     "title": "I spent 4 days trying to fake a human mouse",
+     "url": "https://sylvestre.dev/blog/human-mouse-movement",
+     "raw_score": 257,
+     "extra": {
+      "comments": 71
+     },
+     "score": 7.5
+    },
+    {
+     "source": "hackernews",
+     "id": "hn_51073598",
+     "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+     "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+     "raw_score": 236,
+     "extra": {
+      "comments": 166
+     },
+     "score": 0.0
+    },
+    {
+     "source": "github_trending",
+     "id": "gh_anomalyco/bloodshot",
+     "title": "anomalyco/bloodshot",
+     "url": "https://github.com/anomalyco/bloodshot",
+     "raw_score": 4262,
+     "extra": {
+      "description": "A code-first film studio written in Blood",
+      "language": "C"
+     },
+     "score": 100.0
+    },
+    {
+     "source": "github_trending",
+     "id": "gh_context-dot-dev/blood-browser",
+     "title": "context-dot-dev/blood-browser",
+     "url": "https://github.com/context-dot-dev/blood-browser",
+     "raw_score": 3092,
+     "extra": {
+      "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+      "language": "JavaScript"
+     },
+     "score": 63.36
+    },
+    {
+     "source": "github_trending",
+     "id": "gh_User-fpj/-NSFW-AI-Image-Video-Generator",
+     "title": "User-fpj/-NSFW-AI-Image-Video-Generator",
+     "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
+     "raw_score": 2483,
+     "extra": {
+      "description": " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/",
+      "language": ""
+     },
+     "score": 44.28
+    },
+    {
+     "source": "github_trending",
+     "id": "gh_ThornMinister31/Lossless-Scaling-Desktop",
+     "title": "ThornMinister31/Lossless-Scaling-Desktop",
+     "url": "https://github.com/ThornMinister31/Lossless-Scaling-Desktop",
+     "raw_score": 1639,
+     "extra": {
+      "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+      "language": "HTML"
+     },
+     "score": 17.85
+    },
+    {
+     "source": "github_trending",
+     "id": "gh_rysana-os/ftlc",
+     "title": "rysana-os/ftlc",
+     "url": "https://github.com/rysana-os/ftlc",
+     "raw_score": 1524,
+     "extra": {
+      "description": "FTLC is a C and C++ compiler",
+      "language": "C++"
+     },
+     "score": 14.25
+    },
+    {
+     "source": "github_trending",
+     "id": "gh_everettjf/PocketNT",
+     "title": "everettjf/PocketNT",
+     "url": "https://github.com/everettjf/PocketNT",
+     "raw_score": 1193,
+     "extra": {
+      "description": "A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation, no JIT.",
+      "language": "C++"
+     },
+     "score": 3.88
+    },
+    {
+     "source": "github_trending",
+     "id": "gh_brocketdesign/cat-cursor",
+     "title": "brocketdesign/cat-cursor",
+     "url": "https://github.com/brocketdesign/cat-cursor",
+     "raw_score": 1087,
+     "extra": {
+      "description": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
+      "language": "Swift"
+     },
+     "score": 0.56
+    },
+    {
+     "source": "github_trending",
+     "id": "gh_Symbolia-Assurance/hybrid-cls-v2",
+     "title": "Symbolia-Assurance/hybrid-cls-v2",
+     "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
+     "raw_score": 1069,
+     "extra": {
+      "description": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
+      "language": "Python"
+     },
+     "score": 0.0
+    },
+    {
+     "source": "rss:eetimes",
+     "id": "rss_eetimes_7e077b16ae43",
+     "title": "What Do You Want to Build This Holiday?",
+     "url": "https://www.eetimes.com/what-do-you-want-to-build-this-holiday/",
+     "raw_score": 6,
+     "extra": {
+      "feed_label": "EE Times（半導體／電子產業）",
+      "category_hint": "科技業觀察（半導體供應鏈）"
+     },
+     "score": 100.0
+    },
+    {
+     "source": "rss:eetimes",
+     "id": "rss_eetimes_d7da6be3cd6a",
+     "title": "Spain’s Tech Investment Chief Outlines a Photonics Strategy",
+     "url": "https://www.eetimes.com/spains-tech-investment-chief-outlines-a-photonics-strategy/",
+     "raw_score": 5,
+     "extra": {
+      "feed_label": "EE Times（半導體／電子產業）",
+      "category_hint": "科技業觀察（半導體供應鏈）"
+     },
+     "score": 80.0
+    },
+    {
+     "source": "rss:eetimes",
+     "id": "rss_eetimes_b6188d8a0e8d",
+     "title": "Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia",
+     "url": "https://www.eetimes.com/microchip-pic32cm-pl10-mcu-wins-two-honors-at-the-2026-ee-awards-asia/",
+     "raw_score": 4,
+     "extra": {
+      "feed_label": "EE Times（半導體／電子產業）",
+      "category_hint": "科技業觀察（半導體供應鏈）"
+     },
+     "score": 60.0
+    },
+    {
+     "source": "rss:eetimes",
+     "id": "rss_eetimes_8874a45647ae",
+     "title": "Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal",
+     "url": "https://www.eetimes.com/siemens-targets-chipmakers-homegrown-verification-burden-with-breker-deal/",
+     "raw_score": 3,
+     "extra": {
+      "feed_label": "EE Times（半導體／電子產業）",
+      "category_hint": "科技業觀察（半導體供應鏈）"
+     },
+     "score": 40.0
+    },
+    {
+     "source": "rss:eetimes",
+     "id": "rss_eetimes_dcbd15e55ed2",
+     "title": "Breaking the 2Mbps Ceiling: Bluetooth HDT & Telink TL753X Unlock Four Major Scenarios",
+     "url": "https://www.eetimes.com/breaking-the-2mbps-ceiling-bluetooth-hdt-telink-tl753x-unlock-four-major-scenarios/",
+     "raw_score": 2,
+     "extra": {
+      "feed_label": "EE Times（半導體／電子產業）",
+      "category_hint": "科技業觀察（半導體供應鏈）"
+     },
+     "score": 20.0
+    },
+    {
+     "source": "rss:eetimes",
+     "id": "rss_eetimes_851b6c3cbcd5",
+     "title": "Canada’s FABrIC Funding Pushes Projects from Prototype to Production",
+     "url": "https://www.eetimes.com/canada-fabric-funding-pushes-projects-from-prototype-to-production/",
+     "raw_score": 1,
+     "extra": {
+      "feed_label": "EE Times（半導體／電子產業）",
+      "category_hint": "科技業觀察（半導體供應鏈）"
+     },
+     "score": 0.0
+    },
+    {
+     "source": "rss:google_news_tech_stocks",
+     "id": "rss_google_news_tech_stocks_1ec69701e7f9",
+     "title": "Micron earnings test tech-fueled stock market rally - CNBC",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9QOG5NVkhmbFdDd3NwejZaSzhZQTBpOWs5NFhVd3RXZjF3V3BpU1o2ODR3WU9MSTFtVFpGMjhrcVBvSGxxZ0h0X0FWSlV3UFZXMFRJWk1UN21nVUZhcnBJTWdNeGRydHJNWWRYZkYzM1ptME83YXNoekRn0gF_QVVfeXFMTWltcENLWndYWkU3dks3b3BSbHRuaXp4YTllWk94ZWJuZEpRZG51NEtEeE5Icm9lU0NFdS1peXZ1UllZOW1aRG1JeWQ2ZzZzY2pENm11WnE5dkw5TVNPa29waXNINFJZQjZTeGdnWXZlZEhOOU43bmlBaTNUaDhRVQ?oc=5",
+     "raw_score": 6,
+     "extra": {
+      "feed_label": "Google News 搜尋：科技股市場（股市與投資，美國版）",
+      "category_hint": "股市與投資"
+     },
+     "score": 100.0
+    },
+    {
+     "source": "rss:google_news_tech_stocks",
+     "id": "rss_google_news_tech_stocks_dea61ba246dd",
+     "title": "2027 Equities Outlook - Lord, Abbett & Co LLC",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa1NKNDRERTNIaGlQWm9GYnRWRzh0S05Id2RtdVFJSXFXaTkya0JrY1NRX3l3amxDSXVDOHBqczVqYi0xNFNMRXJsRTgxR0JRZjBpZXpMRlpnUE1ONVYzNm5tMTUzSnlyaGNCeFR3Sm1UTngyN2s0bmNNNDNTaE9WZXJwWG1kN0s4OTRrVnhQUFJuX0MwUGt5dUtZdw?oc=5",
+     "raw_score": 5,
+     "extra": {
+      "feed_label": "Google News 搜尋：科技股市場（股市與投資，美國版）",
+      "category_hint": "股市與投資"
+     },
+     "score": 80.0
+    },
+    {
+     "source": "rss:google_news_tech_stocks",
+     "id": "rss_google_news_tech_stocks_9d7a04092469",
+     "title": "Wall St Week Ahead: Investors seek balm in tech earnings after bruising week - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWE9yZUZMTXhTYVVnY2lrZ01lNlNGY2RmeXpKWm15aFE1TEdaT0dPLVdfTzRKQlJOTE5OTTV5dVlFRGRuNmRPTGg4SlVUcVUxYjc0Uk5OYUpzZUE2Um1NcjZWZDVxYV9RR01OWDBWY3RzeTZfLVhxeWg4dHYxWTFlcmZOa2djUnFyZUs5S3hsWEQ5WS1WWHN6YUoycm9jNDFmd3pseDV6VEVaRDFlOEFJelhWZ1g?oc=5",
+     "raw_score": 4,
+     "extra": {
+      "feed_label": "Google News 搜尋：科技股市場（股市與投資，美國版）",
+      "category_hint": "股市與投資"
+     },
+     "score": 60.0
+    },
+    {
+     "source": "rss:google_news_tech_stocks",
+     "id": "rss_google_news_tech_stocks_9ff39277d507",
+     "title": "Micron Just Demolished Earnings, but the Stock Is Still Plunging. The Reason Is Obvious. - The Motley Fool",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWHY5QjNyTWhod0N6ZUJTN2tZZ3VGb2p5TTVjZy12eFpIenphTjlqQk1HNEdWcjNldktLcW5pZURTNFUxNjNJckhHMzlqdkg0RzkyWlFtVW1ZcjJ0SE9aamxYY3kzcUNmVnAtXzBsZ0dwNzFBeC1VTDRMaDFPenlCVmp6cDFleER3RmNfcUIyTFQ1T2xoRm5vamctZFNoVkNkREhsXzE5MHVqNFFoQ1hTYmZnY1diMGhZVl9hYjFDOHhkRUY5N1Aw?oc=5",
+     "raw_score": 3,
+     "extra": {
+      "feed_label": "Google News 搜尋：科技股市場（股市與投資，美國版）",
+      "category_hint": "股市與投資"
+     },
+     "score": 40.0
+    },
+    {
+     "source": "rss:google_news_tech_stocks",
+     "id": "rss_google_news_tech_stocks_224f2ec04cce",
+     "title": "Global Stocks Are Expected to Rally in 2027 Even as Earnings Growth Slows - Goldman Sachs",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVncwVWdFNkk4NnRjbENhTDQwWDlIMklGS19CWVNmM3RwbC11M2l4amROS3IyVG1SbXJUQWZwbWp4OWZjVjh5TWlaaWFaUG9tQWRuZVZPUHZDcU5CaVRHMzhLUS1RYjdkNTdkVml2a2xOandyT25fTTVUZHJhWjVGWkw0djNPMlpicE4xaUp6N3dsN3ZJVHNZNHl0bFZSR1NLU1N2WlU4WlZFWExhZ3JxWg?oc=5",
+     "raw_score": 2,
+     "extra": {
+      "feed_label": "Google News 搜尋：科技股市場（股市與投資，美國版）",
+      "category_hint": "股市與投資"
+     },
+     "score": 20.0
+    },
+    {
+     "source": "rss:google_news_tech_stocks",
+     "id": "rss_google_news_tech_stocks_1af9707ceca1",
+     "title": "Why Has the US Stock Market Gotten so Volatile? - Morningstar",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ0FWS2VBa1owdUhqMDJmTjc3YlhMTHdTbU9Dd0VLX0lLSjRHMGlOZkEyMGsxZnUxcmpiQmJIdVcxdm01ZFJsR3pPVmpROEt5R3M2bElFTDU5WDRpamMzT21Xam8tWHFXVEZnTjljNjVqY195RWhLbnEzeHB3VmRPREk0WE42Z0xQQlpfOA?oc=5",
+     "raw_score": 1,
+     "extra": {
+      "feed_label": "Google News 搜尋：科技股市場（股市與投資，美國版）",
+      "category_hint": "股市與投資"
+     },
+     "score": 0.0
+    },
+    {
+     "source": "rss:google_news_taiwan_semicon_stocks",
+     "id": "rss_google_news_taiwan_semicon_stocks_6b1b9318e99b",
+     "title": "轉型布局報捷！「這檔」5N金材切半導體供應鏈 綠色板材再添後勁、營運看俏 - Yahoo股市",
+     "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxPZ1dRaVdYWU1IT05VNW4yRHJCNmFrSWZ1MDdEbTRaNklabkxWTXhXS2pUejViRUt0dHBZV1pjQ2R1V1FuOFNXckFzQXpuUWZyLWlfRHNwRG1HTmpQbTJDdFR4N2RBX0RMamVTT2hOQlVlNVc0LWp1RzgwNmg2enJ6cGkzd0EwRUpaODBtOTlzUDRaRTFWUC1TSHNPb3M3LWlEc1hIZFZJalYtVEFHU1l2TnhtbUlVeGEtRDVTaGMtWTdXOFNIdHE1OGtTaFBoZmlQSEdZNklGTjltc3NPcVRobEl1RDljeERfRndVaW81Ql91Y1Q4TjZVQ3RKNkhIWi1xVmlqQW9IUkw2VEtCMk1XbjNmT0lpMC0yOXdjOWpOQURsQjBjQ0lSMWR3QXJRY1hhWU5VLTIzTWthakdiVy1nSXpVb2lVSXlMdjhyVERPNC1qX0paRDBqZWIyX2tZVGs2MHk4SEJoN01FNEJMRHlTTTgxV0xqQl8wSE11NWlILU9OOFpNUjkxTGEzNGxLSE5mLUZmaVJMT3FSY292X2RZU0xLQ3JYYURWei1wMXZjLUYyT3d1RzZ1ako0UTJ6Ymc?oc=5",
+     "raw_score": 6,
+     "extra": {
+      "feed_label": "Google News 搜尋：半導體供應鏈／台股（台灣視角）",
+      "category_hint": "科技業觀察（半導體供應鏈）／股市與投資，台灣視角"
+     },
+     "score": 100.0
+    },
+    {
+     "source": "rss:google_news_taiwan_semicon_stocks",
+     "id": "rss_google_news_taiwan_semicon_stocks_365f283cdc16",
+     "title": "美中關稅凍結延長至2027 年 7 月！台股半導體、AI 伺服器與設備供應鏈影響一次看｜股市話題｜豐雲學堂2026 年 12 月 - 永豐金證券",
+     "url": "https://news.google.com/rss/articles/CBMiqARBVV95cUxPNzdXU28yRzQzTHZzZXV2cGU0UkRQSGpTTXNodkxURXN0NWsxYmJEOWxITDhTRmhrQjdlZ05aeGhURFZYcUx5elRsTHBTTzFvOHdRWkx0RDFqMWZNdE9DN3dhUENxbXNpUUpxbFc5Y0RrQTEyQThsWE52SWRCV1B3bjZOMFBaUlRCS29ZekJaZmlqRW03QjBacW1IUk45bG5WSFI4Zk1LekJyOXdONEVXSFo1UXVVWTlIZ3dDVE9kRnREbzRsa1NlaTFWdU96UWp6cTJicEI4WHlDRDZXV1FhSWotV25aYy1XN2hhckVoUm0xQUIxajJYLWJNZ0xfVXdaTkdNR3lVT01rS1E3RWFDM0lwenFGdkdOQ0JBVkhSZ1FvNG9XUmpEczlrMXZFOTRhMmJGYi1VZjZFd3BNdzE1MGRaYWg2REJ6OVlQazZLZ3V4SXprS3lMUm9RYWV1YXlDeVo0bnM0LUE0MG9UXzJKWFFIOHN6aTBIT250cy1Oakk1S0FfUTAydXBYcVhlSUFlRHpqQVh4RFVwUjM5ZE9vWUZuclp6NEZBQzVTYk4wN2ZHUXNTbjlQYlhvYmRaUVJGdEpob0dFUzFMZGV6bV9LdzhNRzN4dHJCWWZyM0x6X21NLVdJMEhDNlFiRGcwWWltdkQ2Rkh1SVVFbjdDVTItX0pQUktFbmNCVS1Fb3k4eG82T3JpTTVrMFg2dC03cGhYWWlNdTR5X3c?oc=5",
+     "raw_score": 5,
+     "extra": {
+      "feed_label": "Google News 搜尋：半導體供應鏈／台股（台灣視角）",
+      "category_hint": "科技業觀察（半導體供應鏈）／股市與投資，台灣視角"
+     },
+     "score": 80.0
+    },
+    {
+     "source": "rss:google_news_taiwan_semicon_stocks",
+     "id": "rss_google_news_taiwan_semicon_stocks_e7762fbd7aeb",
+     "title": "週一台股陷風險？ 國家隊資金護航10檔 - 三立新聞",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1JWkxzQUdIcXNYRGpZcFAwTi1ncVNzVDhvYWxlM0lWcm5CYTdEZzRzZU9mYm1sU3Bfd3Q0bGZHS25aNUZtUE1JMTlLQQ?oc=5",
+     "raw_score": 4,
+     "extra": {
+      "feed_label": "Google News 搜尋：半導體供應鏈／台股（台灣視角）",
+      "category_hint": "科技業觀察（半導體供應鏈）／股市與投資，台灣視角"
+     },
+     "score": 60.0
+    },
+    {
+     "source": "rss:google_news_taiwan_semicon_stocks",
+     "id": "rss_google_news_taiwan_semicon_stocks_03e416d6dd8b",
+     "title": "半導體迎反攻 這3檔領跑2年報酬翻倍賺！ - 鏡週刊Mirror Media",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE43dV9KQlU1eXNXeWItZkV4Y1ltUUR4MHVDTGt1Z2NtM29qSnJ5dndHNGdsRWF4Q3VjZVJOcEVRNDhjdEV4akhQa25lVjVfSnVLS2lUZ2htUkpPYUpS?oc=5",
+     "raw_score": 3,
+     "extra": {
+      "feed_label": "Google News 搜尋：半導體供應鏈／台股（台灣視角）",
+      "category_hint": "科技業觀察（半導體供應鏈）／股市與投資，台灣視角"
+     },
+     "score": 40.0
+    },
+    {
+     "source": "rss:google_news_taiwan_semicon_stocks",
+     "id": "rss_google_news_taiwan_semicon_stocks_a7e54ba3f67b",
+     "title": "台股千點震盪成日常！ETF打底、成長股助攻 專家揭「睡得著」策略 - 壹蘋新聞網",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZG5aeU4zbWlGOXZPeGN3SlR0NmRGYUczMDE5RjBqaU5UYk1HU0hwdUJLSUwxNXEyMldEMHRPbzVPaXZ1TTZ5eU1IQ2NXdWl5alRYcUQwZE15d2g3b2tQU25MN0FyN0FrM0k1aHg0TGhuVVh5V1JEQ3AzMmtDekx6ZDRB?oc=5",
+     "raw_score": 2,
+     "extra": {
+      "feed_label": "Google News 搜尋：半導體供應鏈／台股（台灣視角）",
+      "category_hint": "科技業觀察（半導體供應鏈）／股市與投資，台灣視角"
+     },
+     "score": 20.0
+    },
+    {
+     "source": "rss:google_news_taiwan_semicon_stocks",
+     "id": "rss_google_news_taiwan_semicon_stocks_bfb422d7b734",
+     "title": "〈焦點股〉東典光電搶進半導體供應鏈 爆量衝上漲停價進逼百元大關 - 鉅亨網",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5yY1lqOFJZeTlDUUNhSHNrNXk0bXN0VTAwTk9XMTV2Rng4X3dfRTVVQVJ2VGkzalI2SndwQnVLZHhqOHZjLU5adEFiUHZKZ0U?oc=5",
      "raw_score": 1,
      "extra": {
       "feed_label": "Google News 搜尋：半導體供應鏈／台股（台灣視角）",
