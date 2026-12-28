@@ -58,7 +58,7 @@ Albert.Chou
 - **屬性：輕量候選池，不是正式主題**——不需要 `README.md`（用 `source.md`）、`youtube_metadata.md`、`social_posts.md`，也不需要回填 `_log/publish_log.md`；Albert 自己過濾後才決定要不要設計成技術頻道（Albert Biahal）或音樂頻道（ChouAP Tunes）的正式主題
 - **兩階段自動化**（程式碼在 `trending-tech/_pipeline/`，workflow 在根目錄 `.github/workflows/trending-tech-*.yml`，檔名前綴比照既有規則）：
   1. **每日蒐集**（`trending-tech-collect.yml`，每天 23:00 台灣時間）：`collect.py` 抓四個來源的當日熱門榜——Hacker News 官方 API（全球、英文）、GitHub 官方 Search API（全球，查「最近 3 天內新建立、star 數最高」的 repo 近似 Trending，不爬 HTML，用 Actions 自動附的 `GITHUB_TOKEN` 驗證）、三個 RSS：EE Times（全球半導體產業英文媒體）、Google News 美國版（英文，科技股市場）、Google News 台灣版（2026-12-14 Albert 要求加入，`hl=zh-TW&gl=TW`，繁體中文查「半導體 供應鏈 台股」，補足台灣視角）——都免金鑰（來源清單在 `trending-tech/_pipeline/sources.json`，可直接改不用動程式），寫進滾動視窗的 `trending-tech/_pipeline/_state/daily_snapshots.json`（保留最近 7 天），直接 commit 到 `main`，不開 PR——這步只是記錄原始數據，沒有內容判斷
-  2. **週一、週五精選**（`trending-tech-curate.yml`，台灣時間 10:00）：`rank.py` 用「跨日加權」（同一項目連續多天上榜 + 分數加總）選出總分最高兩則（不是只看單日快照，避免被單篇一日爆紅的文章洗版），`claude -p` 讀入選結果搭配 `PROMPT_curate.md` 的指示，各自寫一篇 `source.md`（技術角度＋音樂／故事張力角度兩個方向都寫），**開 PR 到 content-hub 讓 Albert 審核**，不直接 push 到 main
+  2. **週一、週五精選**（`trending-tech-curate.yml`，台灣時間 10:00）：`rank.py` 用「跨日加權」（同一項目連續多天上榜 + 分數加總）排出一份候選池（最多 10 則，**排除之前已經寫過 `source.md` 的項目，不管那次有沒有被合併**——2026-12-21 修正，避免同一熱門項目在連續的週一／週五都被重複提案），`claude -p` 讀入這份候選池搭配 `PROMPT_curate.md` 的指示，**自己用「一般大眾看不看得懂、有沒有興趣」篩選出 2 則來寫**（不是機械式選分數最高的——純熱度分數會嚴重偏向 HN／GitHub 開發者社群愛看的學術型／小眾開發議題，對頻道觀眾來說門檻太高，2026-12-21 同步修正），各自寫一篇 `source.md`（技術角度＋音樂／故事張力角度兩個方向都寫，全程白話文），**開 PR 到 content-hub 讓 Albert 審核**，不直接 push 到 main；因此候選數可能是 0～2 則，不是每次都固定兩則
 - **需要的 Secret**：`CLAUDE_CODE_OAUTH_TOKEN`（給週一／週五那支 `claude-code-action` 用）——這個要 Albert 自己到 repo 設定加，Claude Code session 不能自己建立 Secret。這個 token 吃的是 Albert 自己 Claude Code／claude.ai 訂閱的額度（Pro／Max／Ultra／Team／Enterprise 都支援），不是另外單獨計費的 Anthropic Console API Key，取得方式：在任一台已登入該訂閱帳號、裝了 Claude Code CLI 的機器上執行 `claude setup-token`，瀏覽器跳出授權畫面按同意後，終端機會印出一長串 token，複製貼進 repo 的 `CLAUDE_CODE_OAUTH_TOKEN` 這個 Secret（**不是** `ANTHROPIC_API_KEY`，名字要對）。注意：這個 token 綁定執行 `setup-token` 當下登入的那個訂閱帳號、有效期一年到期要重新產生，而且跟 Albert 平常互動用 Claude Code／claude.ai 的額度是**同一個池子**，不是獨立配額。
 - 一樣受本檔案「內容規範」的總規範約束（見下方）；`sources.json` 裡的來源都是公開 RSS／API，不需要也不可以放任何金鑰進去
 
@@ -115,6 +115,7 @@ Albert.Chou
 - **六級 Log 色（INFO／PASS／WARN／FAIL／CRIT／ERROR）維持原樣**，只換頁面的地色、框線與強調色。
 - 色票是從頻道頁截圖實測的；橫幅、頭像圖片本身不放進 repo（只留色票與規則）。
 - 新增任何 Email、HTML 報告、Log 頁面，先套用上面的規則，不要另外發明配色。
+- **工具／腳本的 HTML 報告與 Log，從 `_templates/html_report_template.html` 起手**（2026-12-23）：單一檔案、離線可開，已含 logo、三個頻道的樣式（改 `data-channel`）、可收合章節與六級 Log；件數與總判定由 Log 列自動計算。SIT 與一般工具用技術頻道樣式（`tech`）。
 - **實作**：私有 repo `yt-auto-publish` 的 `scripts/brand_email.py`（色票、橫幅、頭像、頁面外框、表格、數字方塊、HTML 無害化）與 `yt-daily-report` 的 `src/brand_email.py` 是**內容相同的兩份拷貝**（南得呦的 `life` 主題除外：南得呦的報告目前只在 `yt-auto-publish` 產生，`life` 只在那一份，等 `yt-daily-report` 也要出南得呦的報告時再同步）；`chouap-tunes` 的三個 HTML 報告在各自的 CSS 裡用音樂頻道的色（`prepare_release.py` 的報告在 `--channel nandeyou` 時改用南得呦的色）。只寫名稱與路徑，不放連結（見上方「不要在公開紀錄裡放指向 Private repo 的超連結」）。
 
 ## 社群貼文自動化的教訓（2026-12-20，擁有者定案）
@@ -125,6 +126,16 @@ Albert.Chou
   - **社群貼文（FB）維持純手動**：Claude／agy 把該支影片的相關內容（標題、重點、連結等）準備好交給 Albert，由 Albert 自己手動貼上去
   - **YouTube Studio「貼文」分頁**：只能繼續走安全的路線——觀察既有、已核准的 API 呼叫（例如改說明欄的 `videos.update`）會不會順便讓 YouTube 自動把已公開影片補登進這個分頁（2026-12-20 起 agy 正在協助觀察），**不要為了讓貼文分頁自動補齊而另外寫瀏覽器登入自動化**
 - 這條規則目的是提醒以後（包含 Claude 自己）規劃任何「自動發文」類型的自動化之前，先確認是否要用瀏覽器模擬登入操作——如果是，先想清楚帳號被封的風險划不划算，而不是預設「技術上可行就該做」
+
+## 修改程式碼時要回報旗標變動（2026-12-23，擁有者定案）
+
+適用於所有程式碼修改（包含不在這個 repo 裡的工具、交給 agy 部署的檔案）：
+
+- **每次改完程式碼，都要說明有沒有動到旗標**。「旗標」包含：命令列參數、環境變數、檔案開頭的可調常數、開關（true／false）、設定檔欄位、瀏覽器 `localStorage` 的 key、版號常數、顏色變數。
+- **有動到**：用表格逐一列出「檔案／旗標名稱／舊值 → 新值／影響／使用者需不需要動作」。新增、改名、移除、改預設值、名稱沒變但行為變了，都算有動到。
+- **沒動到**：也要明講「這次沒有改到旗標」，不要省略不提。
+- 會影響既有資料或既有用法的旗標（例如 `localStorage` 的 key、預設值、被移除的參數）放在最前面。
+- 交給 agy 執行的 prompt 也要附上同一份旗標清單。
 
 ## 開發模式提醒
 

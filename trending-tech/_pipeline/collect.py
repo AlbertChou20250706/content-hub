@@ -17,6 +17,7 @@ must never crash the whole run: each source is wrapped in try/except and
 simply contributes zero items if it fails, so the other sources still get
 recorded for the day.
 """
+import hashlib
 import json
 import os
 import sys
@@ -173,7 +174,12 @@ def collect_rss(cfg):
                 fetched.append(
                     {
                         "source": f"rss:{feed['name']}",
-                        "id": f"rss_{feed['name']}_{abs(hash(url))}",
+                        # hashlib, not the builtin hash(): Python randomizes
+                        # str hash() per-process by default, so the same url
+                        # would get a different id on every collect.py run
+                        # (breaking cross-day appearance_count for RSS items
+                        # and dodging rank.py's already-curated exclusion).
+                        "id": f"rss_{feed['name']}_{hashlib.sha1(url.encode('utf-8')).hexdigest()[:12]}",
                         "title": title,
                         "url": url,
                         "raw_score": raw_score,
