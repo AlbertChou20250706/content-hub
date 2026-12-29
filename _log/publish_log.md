@@ -77,3 +77,4 @@
 | 2026-12-17 | 不平安夜｜AI創作歌曲・科技業的暗黑聖誕另類搖滾男女對唱 | YouTube 上架（ChouAP Tunes 第 51 首） | https://youtu.be/-LjO-bECdFA | 僅記錄公開連結 |
 | 2026-12-18 | 西方聖誕（Western Christmas Night）｜AI創作歌曲・中英雙語溫馨聖誕夜 | YouTube 上架（南得呦 第 52 首） | https://youtu.be/TOj5CxDdW3s | 僅記錄公開連結 |
 | 2026-12-28 | 碧候之路｜AI創作歌曲・因果人生：最短的假期，最長的回憶 | YouTube 上架（南得呦 第 53 首） | https://youtu.be/UXQ3cOPK_WE | 僅記錄公開連結 |
+| 2026-12-30 | 只對妳投降｜AI創作歌曲・因果人生：全世界都別想，看我舉手的模樣 | YouTube 上架（南得呦 第 54 首） | https://youtu.be/kWzjb3LVUxY | 僅記錄公開連結 |
