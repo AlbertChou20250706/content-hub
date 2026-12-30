@@ -4,7 +4,7 @@
 
 資料夾請留在原位置不要搬：`rank.py` 靠 `trending-tech/*/source.md` 避免重複選題。
 
-## 未分享（8）
+## 未分享（9）
 
 | 候選日期 | 主題 |
 |---|---|
@@ -16,6 +16,7 @@
 | 2026-12-28 | [AI 不只會聊天，還能幫你辦事：中國信託展出 9 項 AI 金融應用](2026-12-28_ctbc-ai-banking/source.md) |
 | 2026-12-28 | [駭客攻擊什麼時候才會停？戴夫寇爾：企業先做 3 件事](2026-12-28_devcore-ai-attacks-three-steps/source.md) |
 | 2026-12-28 | [中小企業請不起資安長，能不能幾家一起請？](2026-12-28_shared-ciso/source.md) |
+| 2026-12-30 | [Google 被駭：兩款 Gemini 4 模型程式碼遭偷，嚴重嗎？](2026-12-30_gemini-model-code-theft/source.md) |
 
 ## 已分享（4）
 
