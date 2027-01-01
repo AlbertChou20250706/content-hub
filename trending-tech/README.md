@@ -5,7 +5,7 @@
 
 資料夾請留在原位置不要搬：`rank.py` 靠 `trending-tech/*/source.md` 避免重複選題。
 
-## 未分享（9）
+## 未分享（10）
 
 | 順序 | 這一集 | 候選 |
 |---|---|---|
@@ -16,6 +16,7 @@
 | 5 | 企業資安怎麼做（兩篇合成一集） | [駭客攻擊什麼時候才會停？戴夫寇爾：企業先做 3 件事](2026-12-28_devcore-ai-attacks-three-steps/source.md)<br>[中小企業請不起資安長，能不能幾家一起請？](2026-12-28_shared-ciso/source.md) |
 | 6 | 後量子加密換鎖 | [網路世界要「換鎖」了：後量子加密和換機潮](2027-01-01_post-quantum-crypto-upgrade/source.md) |
 | 7 | Dirty Wrap 漏洞 | [Dirty Wrap：藏了 8 年的 Linux 漏洞，被 AI 稽核挖出來](2026-12-23_dirty-wrap-linux-ktls-root/source.md) |
+| 8 | Token 和運算力 | [Token 和運算力是什麼？為什麼 AI 額度用得這麼快](2027-01-01_token-vs-compute/source.md) |
 
 ## 先放著（2）
 
