@@ -4,11 +4,10 @@
 
 資料夾請留在原位置不要搬：`rank.py` 靠 `trending-tech/*/source.md` 避免重複選題。
 
-## 未分享（12）
+## 未分享（11）
 
 | 候選日期 | 主題 |
 |---|---|
-| 2026-12-21 | [DeepSeek 推出 V4.1-Flash-1214 更新版](2026-12-21_deepseek-v4-1-flash/source.md) |
 | 2026-12-21 | [TSMC 宣布在德州蓋 226 億美元新晶圓廠](2026-12-21_tsmc-texas-fab/source.md) |
 | 2026-12-23 | [Dirty Wrap：藏了 8 年的 Linux 漏洞，被 AI 稽核挖出來](2026-12-23_dirty-wrap-linux-ktls-root/source.md) |
 | 2026-12-28 | [AI 幫駭客加速，台灣企業求救變多：奧義智慧怎麼看](2026-12-28_ai-hacker-attacks-cycraft/source.md) |
@@ -21,7 +20,7 @@
 | 2026-12-31 | [台積電如何二次轉骨？前研發處長楊光磊的現場經驗（Podcast）](2026-12-31_tsmc-two-transformations-podcast/source.md) |
 | 2027-01-01 | [網路世界要「換鎖」了：後量子加密和換機潮](2027-01-01_post-quantum-crypto-upgrade/source.md) |
 
-## 已分享（4）
+## 已分享（5）
 
 | 候選日期 | 主題 |
 |---|---|
@@ -29,3 +28,4 @@
 | 2026-12-14 | [Ask HN: What are you optimistic about?](2026-12-14_hn-ask-optimistic/source.md) |
 | 2026-12-18 | [The end of Anna's Archive](2026-12-18_end-of-annas-archive/source.md) |
 | 2026-12-18 | [walidboulanouar/freefall](2026-12-18_freefall-voice-screen-agent/source.md) |
+| 2026-12-21 | [DeepSeek 推出 V4.1-Flash-1214 更新版](2026-12-21_deepseek-v4-1-flash/source.md) |
