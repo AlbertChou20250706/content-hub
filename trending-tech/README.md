@@ -4,7 +4,7 @@
 
 資料夾請留在原位置不要搬：`rank.py` 靠 `trending-tech/*/source.md` 避免重複選題。
 
-## 未分享（11）
+## 未分享（12）
 
 | 候選日期 | 主題 |
 |---|---|
@@ -19,6 +19,7 @@
 | 2026-12-30 | [Google 被駭：兩款 Gemini 4 模型程式碼遭偷，嚴重嗎？](2026-12-30_gemini-model-code-theft/source.md) |
 | 2026-12-30 | [微軟 AI 執行長的 2027 年 15 大預測：哪些跟你有關？](2026-12-30_suleyman-ai-predictions-2027/source.md) |
 | 2026-12-31 | [台積電如何二次轉骨？前研發處長楊光磊的現場經驗（Podcast）](2026-12-31_tsmc-two-transformations-podcast/source.md) |
+| 2027-01-01 | [網路世界要「換鎖」了：後量子加密和換機潮](2027-01-01_post-quantum-crypto-upgrade/source.md) |
 
 ## 已分享（4）
 
