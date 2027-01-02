@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """trending-tech daily collection step.
 
-Fetches today's trending signal from three free, no-key sources (Hacker News,
-GitHub Trending, a couple of RSS feeds), scores each item on a 0-100 scale
+Fetches today's trending signal from free, no-key sources (Hacker News,
+GitHub Trending, the Business Next / 數位時代 article list, RSS feeds), scores each item on a 0-100 scale
 within its own source, and appends one snapshot to the rolling window in
 _state/daily_snapshots.json. This step does NOT pick "the best" items — it
 only records raw signal. The Monday/Friday curation step (rank.py +
@@ -18,8 +18,10 @@ simply contributes zero items if it fails, so the other sources still get
 recorded for the day.
 """
 import hashlib
+import html
 import json
 import os
+import re
 import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -145,6 +147,50 @@ def collect_github_trending(cfg):
     return items
 
 
+def parse_bnext_list(page):
+    """Article cards on the 數位時代 list page: link, <h2> title, category link."""
+    found = []
+    seen = set()
+    for card in page.split('data-dl_block="article_list" data-dl_item="article" data-dl_icon="content"')[1:]:
+        link = re.search(r'href="(https://www\.bnext\.com\.tw/article/(\d+)/[^"?#]*)', card)
+        title = re.search(r"<h2\b[^>]*>(.*?)</h2>", card, re.S)
+        if not link or not title or link[2] in seen:
+            continue
+        seen.add(link[2])
+        category = re.search(r'/categories/[^"]*"[^>]*>([^<]*)</a>', card)
+        text = html.unescape(re.sub(r"<[^>]+>", "", title[1])).strip()
+        if text:
+            found.append((link[2], link[1], text, html.unescape(category[1]).strip() if category else ""))
+    return found
+
+
+def collect_bnext(cfg):
+    items = []
+    try:
+        resp = requests.get(cfg["list_url"], timeout=TIMEOUT, headers={"User-Agent": USER_AGENT})
+        resp.raise_for_status()
+        resp.encoding = "utf-8"
+        articles = parse_bnext_list(resp.text)[: cfg["keep_top_n"]]
+        if not articles:
+            raise RuntimeError("no article found on the list page (did the layout change?)")
+        for rank, (article_id, url, title, category) in enumerate(articles):
+            items.append(
+                {
+                    "source": "bnext",
+                    "id": f"bnext_{article_id}",
+                    "title": title,
+                    "url": url,
+                    # No public popularity number; use the list position, like the RSS feeds.
+                    "raw_score": cfg["keep_top_n"] - rank,
+                    "extra": {"feed_label": "數位時代", "category": category, "category_hint": cfg.get("category_hint", "")},
+                }
+            )
+    except Exception as exc:  # noqa: BLE001 - one source failing must not drop the others
+        print(f"[bnext] source failed: {exc}", file=sys.stderr)
+        return []
+    return normalize_scores(items)
+
+
 def collect_rss(cfg):
     import xml.etree.ElementTree as ET
 
@@ -201,6 +247,8 @@ def main():
         all_items += collect_hackernews(sources["hackernews"])
     if sources["github_trending"]["enabled"]:
         all_items += collect_github_trending(sources["github_trending"])
+    if sources.get("bnext", {}).get("enabled"):
+        all_items += collect_bnext(sources["bnext"])
     if sources["rss"]["enabled"]:
         all_items += collect_rss(sources["rss"])
 
@@ -219,6 +267,7 @@ def main():
     print(f"Collected {len(all_items)} items for {today} "
           f"(hn={sum(1 for i in all_items if i['source']=='hackernews')}, "
           f"github={sum(1 for i in all_items if i['source']=='github_trending')}, "
+          f"bnext={sum(1 for i in all_items if i['source']=='bnext')}, "
           f"rss={sum(1 for i in all_items if i['source'].startswith('rss:'))}). "
           f"Window now holds {len(state['snapshots'])} day(s).")
 
