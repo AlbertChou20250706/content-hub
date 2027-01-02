@@ -24,6 +24,11 @@ jobs:
         with:
           python-version: "3.12"
 
+      # Closed and still-open proposals live only on their pull request head;
+      # rank.py reads them so the same item is never proposed twice.
+      - name: Fetch past proposals
+        run: git fetch --quiet origin '+refs/pull/*/head:refs/remotes/pull/*'
+
       - name: Rank this week's collected candidates (deterministic, no LLM)
         run: python3 trending-tech/_pipeline/rank.py
 
